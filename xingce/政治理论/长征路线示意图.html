@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红军长征路线示意图（中央红军主线·可交互）</title>
+<style>
+  :root{
+    --paper:#f4ead2; --paper2:#efe2c4; --ink:#3a2c1c; --red:#b2201f; --red-d:#7d1615;
+    --gold:#c79317; --blue:#2b6da3; --green:#4d7c3a; --purple:#7a4fa3; --orange:#c2681b;
+    --card:#fffaf0; --line:rgba(58,44,28,.18);
+  }
+  :root:not([data-theme="light"]){
+    @media (prefers-color-scheme: dark){
+      --paper:#241d15; --paper2:#2c241a; --ink:#ece1c8; --red:#e1574f; --red-d:#ff8a80;
+      --gold:#e0b34c; --blue:#6aa9dd; --green:#8fbd77; --purple:#b791d6; --orange:#e89a55;
+      --card:#32291d; --line:rgba(236,225,200,.18);
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper2);color:var(--ink);
+    font:15px/1.6 "PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;}
+  header{padding:14px 18px 6px}
+  h1{font-size:20px;margin:0 0 2px}
+  header p{margin:0;font-size:13px;opacity:.75}
+  .wrap{display:grid;grid-template-columns:1fr 300px;gap:14px;padding:10px 18px 8px}
+  @media(max-width:860px){.wrap{grid-template-columns:1fr}}
+  .mapcard,.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);overflow:hidden}
+  svg{display:block;width:100%;height:auto}
+  .panel{padding:14px 16px;align-self:start}
+  @media(max-width:860px){.panel{order:-1}}
+  .panel h2{font-size:16px;margin:0 0 6px;color:var(--red)}
+  .panel .date{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.5px}
+  .panel .desc{font-size:14px;margin:8px 0}
+  .panel .tag{display:inline-block;font-size:12px;background:var(--paper2);border:1px solid var(--line);
+    border-radius:999px;padding:1px 10px;margin:2px 6px 2px 0}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12.5px;padding:8px 18px}
+  .legend label{display:flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+  .swatch{width:14px;height:14px;border-radius:50%;display:inline-block;border:2px solid var(--card);
+    box-shadow:0 0 0 1px var(--line)}
+  .controls{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 4px;align-items:center}
+  button{font:inherit;font-size:13px;border:1px solid var(--red);color:var(--red);background:transparent;
+    border-radius:8px;padding:5px 14px;cursor:pointer}
+  button:hover{background:var(--red);color:#fff}
+  button:disabled{opacity:.4;cursor:default;background:transparent;color:var(--red)}
+  .tip{font-size:12px;opacity:.65}
+  .mnemonic{margin:4px 18px 14px;padding:8px 12px;font-size:13px;background:var(--paper2);
+    border-left:4px solid var(--red);border-radius:0 8px 8px 0}
+  .timeline{overflow-x:auto;padding:6px 12px 14px}
+  .tl{display:flex;gap:0;min-width:max-content}
+  .tl button{position:relative;border:none;border-radius:0;padding:22px 4px 0;width:74px;color:var(--ink);
+    text-align:center;font-size:11px;background:linear-gradient(var(--line),var(--line)) left 10px/100% 2px no-repeat}
+  .tl button::before{content:attr(data-n);position:absolute;top:2px;left:50%;transform:translateX(-50%);
+    width:18px;height:18px;border-radius:50%;background:var(--paper2);border:2px solid var(--ink);
+    font-size:11px;line-height:15px;font-weight:700}
+  .tl button.on{color:var(--red);font-weight:700}
+  .tl button.on::before{background:var(--red);color:#fff;border-color:var(--red)}
+  /* svg styles */
+  .province-label{fill:var(--ink);opacity:.28;font-size:15px;letter-spacing:6px;font-weight:700}
+  .river{fill:none;stroke:var(--blue);stroke-width:2.2;opacity:.55;stroke-dasharray:2 4}
+  .river-label{fill:var(--blue);opacity:.8;font-size:12px;font-style:italic}
+  .grass{fill:var(--green);opacity:.18}
+  .grass-label{fill:var(--green);font-size:12px;font-weight:700;opacity:.85}
+  .snow{fill:#fff;stroke:var(--ink);stroke-width:1;opacity:.85}
+  .route{fill:none;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+  .route.main-base{stroke:var(--line);stroke-width:3.4;stroke-dasharray:6 7}
+  .route.main{stroke:var(--red);filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
+  .route.r25{stroke:var(--orange)} .route.r4{stroke:var(--purple)} .route.r2{stroke:var(--green)}
+  .route.other{stroke-dasharray:8 6;stroke-width:2.6;opacity:.9}
+  .node{cursor:pointer}
+  .node circle.halo{fill:var(--red);opacity:.18}
+  .node circle.dot{fill:var(--red);stroke:var(--card);stroke-width:2}
+  .node text{fill:#fff;font-size:11px;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+  .node .nm{fill:var(--ink);font-size:12px;font-weight:700;dominant-baseline:auto}
+  .node.dim{opacity:.25}
+  .node:hover circle.dot,.node.sel circle.dot{stroke:var(--gold);stroke-width:3}
+  .star{fill:var(--gold);stroke:var(--card);stroke-width:1.5}
+  .meet-label{fill:var(--gold);font-size:12px;font-weight:800}
+  .compass{fill:var(--ink);opacity:.55;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>红军长征路线示意图（1934.10 — 1936.10）</h1>
+  <p>红色实线＝中央红军（红一方面军）主线；点击地图节点或下方时间轴查看考点。示意图为记忆用，非精确地理比例。</p>
+</header>
+
+<div class="wrap">
+  <div class="mapcard">
+    <svg id="map" viewBox="0 0 760 560" role="img" aria-label="中央红军长征路线示意图">
+      <!-- 背景经纬淡线 -->
+      <g opacity=".07" stroke="#000" stroke-width="1">
+        <path d="M0 120H760M0 240H760M0 360H760M0 480H760"/>
+        <path d="M120 0V560M280 0V560M440 0V560M600 0V560"/>
+      </g>
+      <!-- 省份提示字 -->
+      <text class="province-label" x="600" y="470">江西</text>
+      <text class="province-label" x="480" y="478">广西</text>
+      <text class="province-label" x="330" y="420">贵州</text>
+      <text class="province-label" x="120" y="440">云南</text>
+      <text class="province-label" x="120" y="270">西康·四川</text>
+      <text class="province-label" x="240" y="120">甘肃</text>
+      <text class="province-label" x="400" y="80">陕北</text>
+
+      <!-- 江河（示意） -->
+      <path class="river" d="M300 452 q40 -14 80 -6"/>
+      <text class="river-label" x="330" y="448">乌江</text>
+      <path class="river" d="M96 500 q60 -16 110 -4 q40 8 80 -8 q30 -12 60 -2"/>
+      <text class="river-label" x="150" y="500">金沙江</text>
+      <path class="river" d="M150 300 q20 40 10 90"/>
+      <text class="river-label" x="126" y="360">大渡河</text>
+      <path class="river" d="M660 522 q20 -6 40 -2"/>
+      <text class="river-label" x="664" y="518">于都河</text>
+
+      <!-- 草地 -->
+      <ellipse class="grass" cx="250" cy="246" rx="62" ry="26"/>
+      <path class="grass" fill="none" stroke="var(--green)" stroke-width="1.5" opacity=".5"
+        d="M196 246 q14 -8 28 0 t28 0 t28 0 M200 256 q14 -8 28 0 t28 0"/>
+      <text class="grass-label" x="222" y="250">松潘草地</text>
+
+      <!-- 雪山群 -->
+      <g>
+        <path class="snow" d="M176 342 l16 -30 l16 30 z"/>
+        <path class="snow" d="M206 340 l14 -24 l14 24 z"/>
+        <path class="snow" d="M236 336 l12 -20 l12 20 z"/>
+        <text x="176" y="358" fill="var(--ink)" opacity=".75" font-size="11">夹金山·岷山（雪山）</text>
+      </g>
+
+      <!-- 其他方面军路线（默认隐藏） -->
+      <g id="r25layer" hidden>
+        <path class="route other r25" d="M643 289 Q560 250 458 221 Q400 190 350 163 Q400 130 451 106"/>
+        <text x="560" y="248" fill="var(--orange)" font-size="11" font-weight="700">红二十五军（最早到陕北）</text>
+      </g>
+      <g id="r4layer" hidden>
+        <path class="route other r4" d="M287 293 Q230 320 186 318 Q150 320 119 297 Q150 270 222 260 Q250 220 246 206 Q270 170 290 149"/>
+        <text x="96" y="286" fill="var(--purple)" font-size="11" font-weight="700">红四方面军</text>
+      </g>
+      <g id="r2layer" hidden>
+        <path class="route other r2" d="M467 376 Q330 420 150 470 Q96 430 119 297 Q170 268 230 239 Q270 200 326 145"/>
+        <text x="330" y="420" fill="var(--green)" font-size="11" font-weight="700">红二方面军（红二、六军团）</text>
+      </g>
+
+      <!-- 中央红军主线（底色 + 红色进度） -->
+      <path id="routeBase" class="route main-base"/>
+      <path id="routeMain" class="route main" pathLength="100" stroke-dasharray="0 100"/>
+      <!-- 会师接应虚线：吴起方向 → 将台堡/会宁 -->
+      <path class="route" stroke="var(--red)" stroke-dasharray="5 6" stroke-width="2" opacity=".7"
+        d="M383 106 Q340 120 326 145 M326 145 Q305 150 290 149"/>
+
+      <!-- 节点层 -->
+      <g id="nodes"></g>
+
+      <!-- 会宁/将台堡会师星标 -->
+      <g class="node" data-k="meet">
+        <text class="star" x="290" y="151" font-size="20" text-anchor="middle">★</text>
+        <text class="meet-label" x="290" y="176" text-anchor="middle">会宁·将台堡会师</text>
+        <text class="meet-label" x="290" y="190" text-anchor="middle" font-size="10" opacity=".8">1936.10 长征胜利</text>
+      </g>
+
+      <!-- 指北针 -->
+      <g transform="translate(716,40)">
+        <path d="M0 -14 L5 6 L0 1 L-5 6 Z" fill="var(--red)"/>
+        <text class="compass" x="0" y="26" text-anchor="middle">北</text>
+      </g>
+      <!-- 比例尺提示 -->
+      <text x="20" y="548" font-size="10" opacity=".5" fill="var(--ink)">示意图，非等比例</text>
+    </svg>
+  </div>
+
+  <aside class="panel" id="panel">
+    <div class="date" id="pDate">1934.10 — 1936.10</div>
+    <h2 id="pTitle">中央红军长征主线</h2>
+    <div class="desc" id="pDesc">红一方面军（中央红军）从江西<b>于都</b>集结出发，长驱<b>二万五千里</b>、途经 11 省，1935 年 10 月到达陕北吴起镇；1936 年 10 月红军三大主力在甘肃会宁、宁夏将台堡会师，长征胜利结束。点击地图节点查看每个考点。</div>
+    <div id="pTags"></div>
+    <hr style="border:none;border-top:1px solid var(--line);margin:12px 0">
+    <div style="font-size:12.5px;opacity:.85" id="pExtra">
+      <b style="color:var(--red)">四种节点：</b><br>
+      ● 数字节点＝按时间顺序的行军节点<br>
+      ★ 金色星标＝会师 / 重大会议<br>
+      可在下方勾选显示另外三支红军的路线。
+    </div>
+  </aside>
+</div>
+
+<div class="legend">
+  <label><input type="checkbox" id="tg25"> <span class="swatch" style="background:var(--orange)"></span>红二十五军（1934.11 出发，最早到陕北）</label>
+  <label><input type="checkbox" id="tg4"> <span class="swatch" style="background:var(--purple)"></span>红四方面军</label>
+  <label><input type="checkbox" id="tg2"> <span class="swatch" style="background:var(--green)"></span>红二方面军</label>
+</div>
+
+<div class="controls">
+  <button id="btnPlay">▶ 按时间播放</button>
+  <button id="btnReset">重置</button>
+  <span class="tip">播放：依次点亮 15 个节点，配合记忆路线顺序（排序题母版）</span>
+</div>
+
+<div class="mnemonic" id="mnemonic">
+  <b>记忆口诀：</b>于都出发 → <b>湘江</b>惨 → 通道转 → 遵义换帅 → <b>赤水</b>妙（得意之笔）→ <b>金沙</b>跳（出包围）→ 大渡泸定勇 → 雪山草地苦 → <b>腊子口</b>开门 → 吴起到家 → 直罗"奠基礼" → 会宁将台堡大会师。
+</div>
+
+<div class="timeline"><div class="tl" id="tl"></div></div>
+
+<script>
+// 中央红军主线途经点（用于平滑曲线）
+const PATH = [
+  [686,502],[560,505],[505,502],[451,491],[329,437],
+  [298,418],[258,408],[290,384],[305,400],[278,408],
+  [358,476],[186,487],[178,383],[178,358],[198,329],[186,318],
+  [214,285],[222,260],[230,239],[246,206],[266,203],[304,156],
+  [383,106],[430,138]
+];
+// 15 个记忆节点（pi 为在 PATH 中的锚点索引）
+const NODES = [
+ {n:1,  pi:0,  x:686,y:502, nm:"于都出发", date:"1934年10月", anchor:"start",
+  desc:"中央红军从江西瑞金、于都等地夜渡于都河，被迫实行战略转移。于都＝长征集结出发地；民歌《十送红军》。",
+  tags:["二万五千里起点","8.6万余人出发"]},
+ {n:2,  pi:2,  x:505,y:502, nm:"湘江战役", date:"1934年11—12月", anchor:"start",
+  desc:"长征中最惨烈的一战（广西北部），红军由出发时 8.6 万余人锐减至 3 万余人；红34师师长陈树湘“断肠明志”。“三年不饮湘江水”。",
+  tags:["最惨烈","人数锐减","陈树湘"]},
+ {n:3,  pi:3,  x:451,y:491, nm:"通道转兵", date:"1934年12月", anchor:"start",
+  desc:"通道会议决定放弃去湘西与红二、六军团会合的原定计划，改向敌人力量薄弱的贵州进军。",
+  tags:["改向贵州"]},
+ {n:4,  pi:4,  x:352,y:452, nm:"强渡乌江", date:"1935年1月初", anchor:"start",
+  desc:"突破乌江天险，占领黔北重镇遵义，为遵义会议召开创造条件。",
+  tags:["入黔北"]},
+ {n:5,  pi:4,  x:329,y:437, nm:"遵义会议", date:"1935年1月15—17日", anchor:"start", star:true,
+  desc:"事实上确立毛泽东在党中央和红军的领导地位；挽救了党、挽救了红军、挽救了中国革命；生死攸关的转折点；党从幼年走向成熟、独立自主解决中国革命问题的开端。",
+  tags:["最高频考点","伟大转折","毛泽东领导地位"]},
+ {n:6,  pi:9,  x:278,y:408, nm:"四渡赤水", date:"1935年1—3月", anchor:"start",
+  desc:"毛泽东军事指挥的“得意之笔”，声东击西、机动灵活的运动战典范，彻底打乱敌人追剿计划。",
+  tags:["得意之笔","运动战"]},
+ {n:7,  pi:11, x:186,y:487, nm:"巧渡金沙江", date:"1935年5月", anchor:"start",
+  desc:"红军威逼昆明后在皎平渡凭几条小船巧渡金沙江，跳出数十万敌军围追堵截的包围圈。",
+  tags:["跳出包围圈"]},
+ {n:8,  pi:13, x:178,y:358, nm:"大渡河·泸定桥", date:"1935年5月", anchor:"start",
+  desc:"安顺场 17 勇士强渡大渡河；22 名突击队员攀着铁索飞夺泸定桥。两处别混淆：安顺场是渡口，泸定桥是铁索桥。",
+  tags:["17勇士","22名突击队员"]},
+ {n:9,  pi:14, x:198,y:329, nm:"彝海结盟·夹金山", date:"1935年5—6月", anchor:"start",
+  desc:"刘伯承与彝族首领小叶丹“彝海结盟”，顺利通过彝区；随后翻越中央红军长征第一座大雪山——夹金山。",
+  tags:["民族团结","第一座大雪山"]},
+ {n:10, pi:15, x:186,y:318, nm:"懋功会师", date:"1935年6月", anchor:"end", star:true,
+  desc:"中央红军与红四方面军在四川懋功（今小金）会师。两河口会议确定北上川陕甘方针；后战胜张国焘分裂主义。",
+  tags:["红一·红四会师"]},
+ {n:11, pi:18, x:230,y:239, nm:"过松潘草地", date:"1935年8月", anchor:"end",
+  desc:"长征中最艰苦路段之一，饥寒交迫、沼泽密布。“半截皮带”“金色的鱼钩”等故事都发生在过草地时期。",
+  tags:["最艰苦","沙窝/俄界会议"]},
+ {n:12, pi:19, x:246,y:206, nm:"夺取腊子口", date:"1935年9月", anchor:"end",
+  desc:"奇袭突破甘南天险腊子口，打开北上陕甘的门户。",
+  tags:["打开北上门户"]},
+ {n:13, pi:20, x:266,y:203, nm:"哈达铺整编", date:"1935年9月", anchor:"end",
+  desc:"在哈达铺从报纸上得知陕北有红军根据地，正式决定落脚陕北；部队整编为中国工农红军陕甘支队。",
+  tags:["决定去陕北"]},
+ {n:14, pi:22, x:383,y:106, nm:"吴起镇会师", date:"1935年10月19日", anchor:"end", star:true,
+  desc:"中央红军到达陕北吴起镇，与红十五军团会师，中央红军长征胜利结束（注意：不是全部长征结束）。",
+  tags:["中央红军到陕北"]},
+ {n:15, pi:23, x:430,y:138, nm:"直罗镇战役", date:"1935年11月", anchor:"end",
+  desc:"毛泽东称之为把全国革命大本营放在西北举行的“奠基礼”。",
+  tags:["奠基礼"]}
+];
+const MEET = {date:"1936年10月", title:"会宁·将台堡三大主力会师",
+  desc:"10月9日红四方面军与红一方面军会宁会师；10月22日红二方面军与红一方面军将台堡（今属宁夏西吉）会师。红军三大主力会师，标志长征胜利结束。10月22日即长征胜利纪念日——2026年纪念大会选在这一天。",
+  tags:["长征胜利标志","1936.10.22 胜利纪念日"],
+  extra:"<b style='color:var(--red)'>红二十五军：</b>1934年11月从河南罗山出发，1935年9月最早到达陕北永坪，与红二十六、二十七军合编为红十五军团（军团长徐海东）。"};
+
+// Catmull-Rom -> Bezier 平滑曲线
+function smooth(pts){
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=0;i<pts.length-1;i++){
+    const p0=pts[i-1]||pts[i], p1=pts[i], p2=pts[i+1], p3=pts[i+2]||p2;
+    const c1x=p1[0]+(p2[0]-p0[0])/6, c1y=p1[1]+(p2[1]-p0[1])/6;
+    const c2x=p2[0]-(p3[0]-p1[0])/6, c2y=p2[1]-(p3[1]-p1[1])/6;
+    d+=` C${c1x},${c1y} ${c2x},${c2y} ${p2[0]},${p2[1]}`;
+  }
+  return d;
+}
+const routeD=smooth(PATH);
+document.getElementById('routeBase').setAttribute('d',routeD);
+const routeMain=document.getElementById('routeMain');
+routeMain.setAttribute('d',routeD);
+
+// 渲染节点
+const NS='http://www.w3.org/2000/svg';
+const g=document.getElementById('nodes');
+NODES.forEach(nd=>{
+  const el=document.createElementNS(NS,'g');
+  el.setAttribute('class','node');
+  el.setAttribute('data-k','n'+nd.n);
+  const labelDx = nd.anchor==='end' ? 10 : -10;
+  const anchor = nd.anchor==='end' ? 'start' : 'end';
+  let inner=`<circle class="halo" cx="${nd.x}" cy="${nd.y}" r="14"/>
+    <circle class="dot" cx="${nd.x}" cy="${nd.y}" r="9.5"/>
+    <text x="${nd.x}" y="${nd.y+0.5}">${nd.n}</text>
+    <text class="nm" x="${nd.x+labelDx}" y="${nd.y-12}" text-anchor="${anchor}">${nd.nm}</text>`;
+  if(nd.star) inner+=`<text class="star" x="${nd.x+(nd.anchor==='end'?12:-12)}" y="${nd.y-20}" font-size="13" text-anchor="middle">★</text>`;
+  el.innerHTML=inner;
+  el.addEventListener('click',()=>select(nd.n));
+  g.appendChild(el);
+});
+document.querySelector('.node[data-k="meet"]').addEventListener('click',()=>select('meet'));
+
+// 时间轴
+const tl=document.getElementById('tl');
+NODES.forEach(nd=>{
+  const b=document.createElement('button');
+  b.setAttribute('data-n',nd.n); b.setAttribute('data-k','n'+nd.n);
+  b.textContent=nd.nm;
+  b.addEventListener('click',()=>select(nd.n));
+  tl.appendChild(b);
+});
+
+const $=s=>document.querySelector(s);
+function setProgress(toN){
+  const max=NODES[NODES.length-1].pi;
+  const pct = toN===0 ? 0 : (NODES[toN-1].pi/max)*100;
+  routeMain.setAttribute('stroke-dasharray',`${pct} 100`);
+  document.querySelectorAll('#nodes .node').forEach(el=>{
+    const k=+el.getAttribute('data-k').slice(1);
+    el.classList.toggle('dim', toN>0 && k>toN);
+  });
+}
+function select(k){
+  stopPlay();
+  if(k==='meet'){
+    setProgress(15);
+    $('#pDate').textContent=MEET.date; $('#pTitle').textContent=MEET.title;
+    $('#pDesc').innerHTML=MEET.desc; $('#pTags').innerHTML=MEET.tags.map(t=>`<span class="tag">${t}</span>`).join('');
+    $('#pExtra').innerHTML=MEET.extra;
+    markTL('meet');
+    document.querySelector('.node[data-k="meet"]').classList.add('sel');
+    return;
+  }
+  const nd=NODES[k-1];
+  setProgress(k);
+  $('#pDate').textContent=nd.date; $('#pTitle').textContent=`${k}. ${nd.nm}`;
+  $('#pDesc').innerHTML=nd.desc;
+  $('#pTags').innerHTML=nd.tags.map(t=>`<span class="tag">${t}</span>`).join('');
+  $('#pExtra').innerHTML = k===5
+    ? '<b style="color:var(--gold)">遵义会议后：</b>张闻天（洛甫）负总责；成立毛泽东、周恩来、王稼祥“三人军事指挥小组”。'
+    : k===6 ? '<b style="color:var(--red)">记忆：</b>“得意之笔”是毛泽东本人对四渡赤水的评价。'
+    : k===7 ? '<b style="color:var(--red)">易混：</b>湘江＝最惨烈；金沙江＝跳出包围圈。'
+    : k===14 ? '<b style="color:var(--red)">易错：</b>1935.10 吴起镇只是中央红军完成长征；1936.10 三大主力会师才是长征全部结束。'
+    : '';
+  markTL('n'+k);
+}
+function markTL(key){
+  document.querySelectorAll('.tl button').forEach(b=>b.classList.toggle('on',b.getAttribute('data-k')===key));
+  document.querySelectorAll('.node').forEach(el=>el.classList.remove('sel'));
+  const el=document.querySelector(`.node[data-k="${key}"]`); if(el)el.classList.add('sel');
+}
+
+// 播放
+let timer=null;
+function stopPlay(){ if(timer){clearInterval(timer);timer=null;} $('#btnPlay').textContent='▶ 按时间播放'; $('#btnPlay').disabled=false; }
+$('#btnPlay').addEventListener('click',function(){
+  if(timer){stopPlay();return;}
+  let cur=0; this.textContent='⏸ 暂停';
+  timer=setInterval(()=>{ cur++; if(cur>15){clearInterval(timer);timer=null;$('#btnPlay').textContent='▶ 按时间播放';return;} select(cur); },1100);
+});
+$('#btnReset').addEventListener('click',()=>{
+  stopPlay(); setProgress(0); markTL(null);
+  $('#pDate').textContent='1934.10 — 1936.10'; $('#pTitle').textContent='中央红军长征主线';
+  $('#pDesc').innerHTML='红一方面军（中央红军）从江西<b>于都</b>集结出发，长驱<b>二万五千里</b>、途经 11 省，1935 年 10 月到达陕北吴起镇；1936 年 10 月红军三大主力在甘肃会宁、宁夏将台堡会师，长征胜利结束。点击地图节点查看每个考点。';
+  $('#pTags').innerHTML='';
+  $('#pExtra').innerHTML='<b style="color:var(--red)">四种节点：</b><br>● 数字节点＝按时间顺序的行军节点<br>★ 金色星标＝会师 / 重大会议<br>可在下方勾选显示另外三支红军的路线。';
+});
+// 图层开关
+[['tg25','r25layer'],['tg4','r4layer'],['tg2','r2layer']].forEach(([cb,layer])=>{
+  $('#'+cb).addEventListener('change',e=>{ $('#'+layer).hidden=!e.target.checked; });
+});
+</script>
+</body>
+</html>
