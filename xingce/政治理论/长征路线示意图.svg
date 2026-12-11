@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
+<defs><style>
+.prov{fill:#3a2c1c;opacity:.22;font-size:20px;letter-spacing:10px;font-weight:700}
+.river{fill:none;stroke:#2b6da3;stroke-width:2.6;opacity:.5;stroke-dasharray:2 5}
+.rlabel{fill:#2b6da3;opacity:.85;font-size:14px;font-style:italic}
+.grass{fill:#4d7c3a;opacity:.16}
+.glabel{fill:#4d7c3a;font-size:14px;font-weight:700;opacity:.9}
+.snow{fill:#fff;stroke:#3a2c1c;stroke-width:1.2;opacity:.9}
+.slabel{fill:#3a2c1c;opacity:.75;font-size:13px}
+.rbase{fill:none;stroke:rgba(58,44,28,.22);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.rmain{fill:none;stroke:#b2201f;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round}
+.other{fill:none;stroke-width:3;stroke-dasharray:9 7;stroke-linecap:round;opacity:.85}
+.dot{fill:#b2201f;stroke:#fffaf0;stroke-width:2.5}
+.num{fill:#fff;font-size:13px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.nm{fill:#3a2c1c;font-size:14px;font-weight:700}
+.nms{fill:#b2201f;font-size:15px;font-weight:800}
+.star{fill:#c79317;stroke:#fffaf0;stroke-width:1.2}
+.meet{fill:#c79317;font-size:16px;font-weight:800}
+.meet2{fill:#c79317;font-size:12px;opacity:.95}
+.ttl{fill:#3a2c1c;font-size:24px;font-weight:800}
+.sub{fill:#3a2c1c;opacity:.65;font-size:13px}
+.lg{fill:#3a2c1c;font-size:13.5px}
+.legendbox{fill:#fffaf0;stroke:rgba(58,44,28,.2)}
+.note{fill:#3a2c1c;font-size:12.5px;opacity:.85}
+.frame{fill:#f4ead2}
+</style></defs>
+<rect class="frame" x="0" y="0" width="900" height="690"/>
+<text class="ttl" x="30" y="42">红军长征路线示意图</text>
+<text class="sub" x="30" y="66">1934.10—1936.10 ｜ 粗红线为中央红军（红一方面军）主线，长驱二万五千里、途经11省 ｜ 示意非等比例</text>
+<text class="prov" x="640" y="470">江西</text>
+<text class="prov" x="520" y="478">广西</text>
+<text class="prov" x="360" y="420">贵州</text>
+<text class="prov" x="120" y="440">云南</text>
+<text class="prov" x="110" y="270">西康·四川</text>
+<text class="prov" x="280" y="120">甘肃</text>
+<text class="prov" x="486" y="64">陕北</text>
+<path class="river" d="M300 452 q40 -14 80 -6"/><text class="rlabel" x="330" y="448">乌江</text>
+<path class="river" d="M96 500 q60 -16 110 -4 q40 8 80 -8 q30 -12 60 -2"/><text class="rlabel" x="150" y="500">金沙江</text>
+<path class="river" d="M150 300 q20 40 10 90"/><text class="rlabel" x="126" y="360">大渡河</text>
+<path class="river" d="M660 522 q20 -6 40 -2"/><text class="rlabel" x="686" y="548">于都河</text>
+<ellipse class="grass" cx="250" cy="246" rx="66" ry="28"/>
+<path fill="none" stroke="#4d7c3a" stroke-width="1.6" opacity=".5" d="M190 246 q15 -9 30 0 t30 0 t30 0 M196 258 q15 -9 30 0 t30 0"/>
+<text class="glabel" x="196" y="284">松潘草地</text>
+<path class="snow" d="M176 342 l16 -30 l16 30 z"/>
+<path class="snow" d="M206 340 l14 -24 l14 24 z"/>
+<path class="snow" d="M236 336 l12 -20 l12 20 z"/>
+<text class="slabel" x="160" y="360">夹金山·岷山（雪山）</text>
+<path class="other" stroke="#c2681b" d="M643 289 Q560 250 458 221 Q400 190 350 163 Q400 130 451 106"/>
+<text fill="#c2681b" font-size="12.5" font-weight="700" x="470" y="270">红二十五军（1934.11出发，最早到陕北）</text>
+<path class="other" stroke="#7a4fa3" d="M287 293 Q230 320 186 318 Q150 320 119 297 Q150 270 222 260 Q250 220 246 206 Q270 170 290 149"/>
+<text fill="#7a4fa3" font-size="12.5" font-weight="700" x="92" y="286">红四方面军</text>
+<path class="other" stroke="#4d7c3a" d="M467 376 Q330 420 150 470 Q96 430 119 297 Q170 268 230 239 Q270 200 326 145"/>
+<text fill="#4d7c3a" font-size="12.5" font-weight="700" x="392" y="352">红二方面军（红二、六军团）</text>
+<path class="rbase" d="M686,502 C665.0,502.5 590.2,505.0 560,505 C529.8,505.0 523.2,504.3 505,502 C486.8,499.7 480.3,501.8 451,491 C421.7,480.2 354.5,449.2 329,437 C303.5,424.8 309.8,422.8 298,418 C286.2,413.2 259.3,413.7 258,408 C256.7,402.3 282.2,385.3 290,384 C297.8,382.7 307.0,396.0 305,400 C303.0,404.0 269.2,395.3 278,408 C286.8,420.7 373.3,462.8 358,476 C342.7,489.2 216.0,502.5 186,487 C156.0,471.5 179.3,404.5 178,383 C176.7,361.5 174.7,367.0 178,358 C181.3,349.0 196.7,335.7 198,329 C199.3,322.3 183.3,325.3 186,318 C188.7,310.7 208.0,294.7 214,285 C220.0,275.3 219.3,267.7 222,260 C224.7,252.3 226.0,248.0 230,239 C234.0,230.0 240.0,212.0 246,206 C252.0,200.0 256.3,211.3 266,203 C275.7,194.7 284.5,172.2 304,156 C323.5,139.8 362.0,109.0 383,106 C404.0,103.0 422.2,132.7 430,138"/>
+<path class="rmain" d="M686,502 C665.0,502.5 590.2,505.0 560,505 C529.8,505.0 523.2,504.3 505,502 C486.8,499.7 480.3,501.8 451,491 C421.7,480.2 354.5,449.2 329,437 C303.5,424.8 309.8,422.8 298,418 C286.2,413.2 259.3,413.7 258,408 C256.7,402.3 282.2,385.3 290,384 C297.8,382.7 307.0,396.0 305,400 C303.0,404.0 269.2,395.3 278,408 C286.8,420.7 373.3,462.8 358,476 C342.7,489.2 216.0,502.5 186,487 C156.0,471.5 179.3,404.5 178,383 C176.7,361.5 174.7,367.0 178,358 C181.3,349.0 196.7,335.7 198,329 C199.3,322.3 183.3,325.3 186,318 C188.7,310.7 208.0,294.7 214,285 C220.0,275.3 219.3,267.7 222,260 C224.7,252.3 226.0,248.0 230,239 C234.0,230.0 240.0,212.0 246,206 C252.0,200.0 256.3,211.3 266,203 C275.7,194.7 284.5,172.2 304,156 C323.5,139.8 362.0,109.0 383,106 C404.0,103.0 422.2,132.7 430,138"/>
+<path class="other" stroke="#b2201f" stroke-width="2.4" opacity=".75" d="M383 106 Q340 120 326 145 M326 145 Q305 150 290 149"/>
+<text class="star" x="286" y="152" font-size="24" text-anchor="middle">★</text>
+<text class="meet" x="270" y="146" text-anchor="end">会宁·将台堡会师</text>
+<text class="meet2" x="270" y="164" text-anchor="end">1936.10 三大主力会师·长征胜利</text>
+<circle cx="686" cy="502" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="686" cy="502" r="11"/>
+<text class="num" x="686" y="502.5">1</text>
+<text class="nm" x="698" y="488" text-anchor="start">于都出发</text>
+<circle cx="505" cy="502" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="505" cy="502" r="11"/>
+<text class="num" x="505" y="502.5">2</text>
+<text class="nm" x="517" y="488" text-anchor="start">湘江战役</text>
+<circle cx="451" cy="491" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="451" cy="491" r="11"/>
+<text class="num" x="451" y="491.5">3</text>
+<text class="nm" x="463" y="477" text-anchor="start">通道转兵</text>
+<circle cx="352" cy="452" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="352" cy="452" r="11"/>
+<text class="num" x="352" y="452.5">4</text>
+<text class="nm" x="364" y="476" text-anchor="start">强渡乌江</text>
+<circle cx="329" cy="437" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="329" cy="437" r="11"/>
+<text class="num" x="329" y="437.5">5</text>
+<text class="nms" x="317" y="423" text-anchor="end">遵义会议</text>
+<circle cx="278" cy="408" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="278" cy="408" r="11"/>
+<text class="num" x="278" y="408.5">6</text>
+<text class="nm" x="290" y="394" text-anchor="start">四渡赤水</text>
+<circle cx="186" cy="487" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="186" cy="487" r="11"/>
+<text class="num" x="186" y="487.5">7</text>
+<text class="nm" x="174" y="473" text-anchor="end">巧渡金沙江</text>
+<circle cx="178" cy="358" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="178" cy="358" r="11"/>
+<text class="num" x="178" y="358.5">8</text>
+<text class="nm" x="166" y="344" text-anchor="end">大渡河·泸定桥</text>
+<circle cx="198" cy="329" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="198" cy="329" r="11"/>
+<text class="num" x="198" y="329.5">9</text>
+<text class="nm" x="186" y="315" text-anchor="end">彝海结盟·夹金山</text>
+<circle cx="186" cy="318" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="186" cy="318" r="11"/>
+<text class="num" x="186" y="318.5">10</text>
+<text class="nms" x="198" y="302" text-anchor="start">懋功会师</text>
+<circle cx="230" cy="239" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="230" cy="239" r="11"/>
+<text class="num" x="230" y="239.5">11</text>
+<text class="nm" x="218" y="223" text-anchor="end">过松潘草地</text>
+<circle cx="246" cy="206" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="246" cy="206" r="11"/>
+<text class="num" x="246" y="206.5">12</text>
+<text class="nm" x="234" y="192" text-anchor="end">夺取腊子口</text>
+<circle cx="266" cy="203" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="266" cy="203" r="11"/>
+<text class="num" x="266" y="203.5">13</text>
+<text class="nm" x="278" y="229" text-anchor="start">哈达铺整编</text>
+<circle cx="383" cy="106" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="383" cy="106" r="11"/>
+<text class="num" x="383" y="106.5">14</text>
+<text class="nms" x="371" y="92" text-anchor="end">吴起镇会师</text>
+<circle cx="430" cy="138" r="17" fill="#b2201f" opacity=".15"/>
+<circle class="dot" cx="430" cy="138" r="11"/>
+<text class="num" x="430" y="138.5">15</text>
+<text class="nm" x="442" y="124" text-anchor="start">直罗镇战役</text>
+<g transform="translate(856,46)"><path d="M0 -16 L6 7 L0 1 L-6 7 Z" fill="#b2201f"/>
+<text x="0" y="30" text-anchor="middle" font-size="13" fill="#3a2c1c" opacity=".6">北</text></g>
+<g transform="translate(30,566)">
+<rect class="legendbox" x="0" y="0" width="840" height="74" rx="10"/>
+<line x1="22" y1="26" x2="62" y2="26" stroke="#b2201f" stroke-width="4.4" stroke-linecap="round"/>
+<text class="lg" x="74" y="31">中央红军（红一方面军）主线</text>
+<line x1="300" y1="26" x2="340" y2="26" stroke="#c2681b" stroke-width="3" stroke-dasharray="9 7"/>
+<text class="lg" x="352" y="31">红二十五军</text>
+<line x1="460" y1="26" x2="500" y2="26" stroke="#7a4fa3" stroke-width="3" stroke-dasharray="9 7"/>
+<text class="lg" x="512" y="31">红四方面军</text>
+<line x1="620" y1="26" x2="660" y2="26" stroke="#4d7c3a" stroke-width="3" stroke-dasharray="9 7"/>
+<text class="lg" x="672" y="31">红二方面军</text>
+<text class="star" x="30" y="60" font-size="17" text-anchor="middle">★</text>
+<text class="lg" x="46" y="65">三大主力会师（1936.10）</text>
+<circle cx="252" cy="55" r="10" fill="#b2201f" stroke="#fffaf0" stroke-width="2.5"/>
+<text x="252" y="59.5" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">n</text>
+<text class="lg" x="270" y="65">按时间顺序的行军节点（红色名称＝重要会议/会师）</text>
+</g>
+<text class="note" x="30" y="666">口诀：于都出发→湘江惨→通道转→遵义换帅→赤水妙（得意之笔）→金沙跳（跳出包围）→大渡泸定勇→雪山草地苦→腊子口开门→哈达铺定向</text>
+<text class="note" x="30" y="684">　　　　→吴起到家（1935.10 中央红军结束）→直罗“奠基礼”→会宁将台堡大会师（1936.10 长征胜利结束）</text>
+</svg>
