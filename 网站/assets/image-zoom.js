@@ -24,6 +24,8 @@
 .img-zoom-prev{left:18px;}
 .img-zoom-next{right:18px;}
 @media (max-width:600px){.img-zoom-hint{display:none;}.img-zoom-nav{width:40px;height:40px;font-size:22px;}}
+.content img{cursor:zoom-in;}
+.content a img{cursor:pointer;}
 `;
 
   var MIN_SCALE = 0.2;
@@ -206,21 +208,59 @@
       rotate + 'deg)';
   }
 
+  var svgDimCache = {};
+
+  // 取图片基准尺寸；只有 viewBox 的 SVG 用 fetch 解析 viewBox
+  function resolveDims(cb) {
+    if (bigImg.naturalWidth) {
+      cb(bigImg.naturalWidth, bigImg.naturalHeight);
+      return;
+    }
+    var src = bigImg.src;
+    if (svgDimCache[src]) {
+      cb(svgDimCache[src][0], svgDimCache[src][1]);
+      return;
+    }
+    if (/\.svg(\?|#|$)/i.test(src.split('#')[0].split('?')[0])) {
+      fetch(src)
+        .then(function (r) {
+          return r.text();
+        })
+        .then(function (t) {
+          var m = /viewBox=["']?([-\d.\s]+)["']?/i.exec(t);
+          var p = m ? m[1].trim().split(/\s+/).map(Number) : null;
+          var d = p && p.length === 4 ? [p[2], p[3]] : [window.innerWidth * 0.8, window.innerHeight * 0.6];
+          svgDimCache[src] = d;
+          cb(d[0], d[1]);
+        })
+        .catch(function () {
+          cb(window.innerWidth * 0.8, window.innerHeight * 0.6);
+        });
+    } else {
+      cb(bigImg.width || window.innerWidth * 0.8, bigImg.height || window.innerHeight * 0.6);
+    }
+  }
+
+  var baseW = 0;
+  var baseH = 0;
+
   // 适应窗口（保持 1:1 像素优先，窗口装不下才缩小）
   function fit() {
-    var rect = bigImg.getBoundingClientRect();
-    // getBoundingClientRect 受当前 transform 影响，用 natural 尺寸计算
-    var w = bigImg.naturalWidth || bigImg.width;
-    var h = bigImg.naturalHeight || bigImg.height;
-    var vw = window.innerWidth - 80;
-    var vh = window.innerHeight - 120;
-    var rotated = rotate % 180 !== 0;
-    var dw = rotated ? vh : vw;
-    var dh = rotated ? vw : vh;
-    scale = Math.min(1, dw / w, dh / h);
-    tx = 0;
-    ty = 0;
-    apply();
+    resolveDims(function (w, h) {
+      baseW = w;
+      baseH = h;
+      bigImg.style.width = w + 'px';
+      bigImg.style.height = h + 'px';
+      var vw = window.innerWidth - 80;
+      var vh = window.innerHeight - 120;
+      var rotated = rotate % 180 !== 0;
+      var dw = rotated ? vh : vw;
+      var dh = rotated ? vw : vh;
+      scale = Math.min(1, dw / w, dh / h);
+      tx = 0;
+      ty = 0;
+      apply();
+    });
   }
 
   function zoomAt(next, cx, cy) {
@@ -242,12 +282,8 @@
     return Array.prototype.slice
       .call(content.querySelectorAll('img'))
       .filter(function (img) {
-        // 排除：链接内图片、表情图标、灯箱自身
-        return (
-          !img.closest('a') &&
-          !img.closest('.img-zoom-overlay') &&
-          img.naturalWidth !== 0
-        );
+        // 排除：链接内图片、灯箱自身（SVG 等无固有尺寸的图片也保留）
+        return !img.closest('a') && !img.closest('.img-zoom-overlay');
       });
   }
 
