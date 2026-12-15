@@ -204,6 +204,9 @@
 - 🧮 [必背公式与规则总册](/必公.md)
 - 📚 [综合笔记](/notes/README.md)
 - 📄 [真题](/past-exams/README.md)
+  - 2027 四川省考
+    - [行测真题及解析（100题）](past-exams/2027-sichuan-xingce.html ':ignore')
+    - 公安专业科目真题（待收录）
   - [套卷复盘模板](/past-exams/套卷复盘模板.md)
   - [数量与几何·公式配套真题（52题）](/past-exams/quantitative/公式配套真题.md)
   - [申论·知识点配套真题（23题）](/past-exams/essay/知识点配套真题.md)
