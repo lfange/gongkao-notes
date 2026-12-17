@@ -175,7 +175,7 @@
   - [情境题专项专题](/police-recruit/情境题专项专题.md)
 - 🏢 **事业单位**
   - [考试模块与知识点细分](/institutions/事业单位考试模块与知识点细分.md)
-  - **公基核心易考（22讲）**
+  - **公基核心易考（23讲）**
     - [00 · 大纲](/institutions/public-basics/00-大纲.md)
     - [01 · 法理学](/institutions/public-basics/01-法理学.md)
     - [02 · 宪法](/institutions/public-basics/02-宪法.md)
@@ -199,6 +199,7 @@
     - [20 · 法定公文文种辨析](/institutions/public-basics/20-法定公文文种辨析.md)
     - [21 · 公文格式与处理](/institutions/public-basics/21-公文格式与处理.md)
     - [22 · 公民道德与核心价值观](/institutions/public-basics/22-公民道德与核心价值观.md)
+    - [23 · 党的历史发展](/institutions/public-basics/23-党的历史发展.md)
 - ❌ [错题本](/错题本.md)
 - 🧭 [精细化知识点总索引](/知识点精细化总索引.md)
 - 🧮 [必背公式与规则总册](/必公.md)
