@@ -1,0 +1,142 @@
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8rpx 20rpx;
+}
+
+.top-text {
+  font-size: 26rpx;
+  color: #5f6570;
+}
+
+.clear-btn {
+  font-size: 26rpx;
+  color: #c0392b;
+}
+
+.w-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.w-from {
+  font-size: 22rpx;
+  border-radius: 8rpx;
+  padding: 4rpx 16rpx;
+}
+
+.from-quiz {
+  background: #e8eef8;
+  color: #1a3a6b;
+}
+
+.from-qa {
+  background: #fdf6e7;
+  color: #7a5b17;
+}
+
+.w-del {
+  font-size: 24rpx;
+  color: #8a8f99;
+}
+
+.w-stem {
+  font-size: 29rpx;
+  font-weight: 600;
+  line-height: 1.65;
+  color: #2b2f36;
+  margin-bottom: 18rpx;
+}
+
+.w-choice {
+  display: flex;
+  align-items: center;
+  border: 2rpx solid #e3e8f0;
+  border-radius: 12rpx;
+  padding: 16rpx 18rpx;
+  margin-bottom: 12rpx;
+}
+
+.w-letter {
+  font-weight: 700;
+  margin-right: 14rpx;
+  color: #5f6570;
+}
+
+.w-ctext {
+  flex: 1;
+  font-size: 26rpx;
+  line-height: 1.55;
+  color: #333;
+}
+
+.w-tag {
+  font-size: 20rpx;
+  color: #fff;
+  background: #1f9254;
+  border-radius: 8rpx;
+  padding: 2rpx 12rpx;
+  margin-left: 10rpx;
+  flex-shrink: 0;
+}
+
+.w-tag-wrong {
+  background: #c0392b;
+}
+
+.w-choice-right {
+  border-color: #1f9254;
+  background: #e9f7ef;
+}
+
+.w-choice-wrong {
+  border-color: #c0392b;
+  background: #fdecea;
+}
+
+.w-analysis {
+  margin-top: 12rpx;
+  background: #f7f9fd;
+  border-radius: 12rpx;
+  padding: 18rpx 20rpx;
+  font-size: 26rpx;
+  line-height: 1.7;
+  color: #333;
+}
+
+.w-answer {
+  background: #f7f9fd;
+  border-radius: 12rpx;
+  padding: 18rpx 20rpx;
+}
+
+.w-answer-label {
+  font-size: 24rpx;
+  color: #1f9254;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.empty {
+  text-align: center;
+  padding: 160rpx 0;
+}
+
+.empty-icon {
+  font-size: 90rpx;
+}
+
+.empty-text {
+  font-size: 32rpx;
+  color: #5f6570;
+  margin-top: 24rpx;
+}
+
+.empty-sub {
+  font-size: 24rpx;
+  color: #aab0ba;
+  margin-top: 12rpx;
+}

@@ -1,0 +1,15 @@
+<view class="page-wrap">
+  <view class="sec-title">速记卡（考前 5 分钟过一遍）</view>
+
+  <view class="mnemo-card" wx:for="{{mnemonics}}" wx:key="index">
+    <view class="mnemo-index">{{index + 1}}</view>
+    <view class="mnemo-text">{{item}}</view>
+  </view>
+
+  <view class="sec-title sec-title-gap">易错点清单</view>
+
+  <view class="card mistake-item" wx:for="{{mistakes}}" wx:key="index">
+    <view class="mistake-no">{{index + 1}}</view>
+    <view class="mistake-text"><rich-text nodes="{{item}}"></rich-text></view>
+  </view>
+</view>

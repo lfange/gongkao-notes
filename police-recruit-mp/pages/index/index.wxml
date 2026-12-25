@@ -1,0 +1,72 @@
+<view class="page-wrap">
+  <!-- 专题头图 -->
+  <view class="hero">
+    <view class="hero-badge">招警考试 · 公安专业科目</view>
+    <view class="hero-title">招警考试专题库</view>
+    <view class="hero-sub">人民警察法 / 刑法刑诉 / 治安处罚 / 行政执法 … 16 篇资料</view>
+    <view class="hero-stats">
+      <view class="stat">
+        <view class="stat-num">{{totalCount}}</view>
+        <view class="stat-label">资料篇数</view>
+      </view>
+      <view class="stat">
+        <view class="stat-num">{{readCount}}/{{totalCount}}</view>
+        <view class="stat-label">已读</view>
+      </view>
+      <view class="stat stat-link" bindtap="openWrongbook">
+        <view class="stat-num">{{wrongCount}}</view>
+        <view class="stat-label">错题本 ›</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 互动学习入口（警械专题） -->
+  <view class="grid">
+    <view class="grid-item" data-url="/pages/quiz/quiz" bindtap="switchTab">
+      <view class="grid-icon">📝</view>
+      <view class="grid-name">精讲例题</view>
+      <view class="grid-sub">在线作答</view>
+    </view>
+    <view class="grid-item" data-url="/pages/practice/practice" bindtap="switchTab">
+      <view class="grid-icon">🙋</view>
+      <view class="grid-name">自测练习</view>
+      <view class="grid-sub">5 题问答</view>
+    </view>
+    <view class="grid-item" data-url="/pages/mnemonic/mnemonic" bindtap="switchTab">
+      <view class="grid-icon">🗯️</view>
+      <view class="grid-name">速记口诀</view>
+      <view class="grid-sub">考前冲刺</view>
+    </view>
+    <view class="grid-item" bindtap="openWrongbook">
+      <view class="grid-icon">📒</view>
+      <view class="grid-name">我的错题本</view>
+      <view class="grid-sub">{{wrongCount}} 道错题</view>
+    </view>
+  </view>
+
+  <!-- 分组资料列表 -->
+  <block wx:for="{{groups}}" wx:key="group" wx:for-item="g">
+    <view class="sec-title">{{g.group}}（{{g.docs.length}}）</view>
+    <view
+      wx:for="{{g.docs}}"
+      wx:key="id"
+      wx:for-item="doc"
+      class="card doc-card {{doc.read ? 'is-read' : ''}}"
+      data-id="{{doc.id}}"
+      bindtap="openDoc"
+    >
+      <view class="doc-index">
+        <view wx:if="{{doc.interactive}}" class="doc-star">⭐</view>
+        <view wx:else class="doc-dot"></view>
+      </view>
+      <view class="doc-body">
+        <view class="doc-name">
+          <text>{{doc.short}}</text>
+          <text wx:if="{{doc.interactive}}" class="doc-tag">互动</text>
+        </view>
+        <view class="doc-desc">{{doc.desc}}</view>
+      </view>
+      <view wx:if="{{doc.read}}" class="doc-check">✓</view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,75 @@
+<view class="page-wrap">
+  <view class="detail-title">{{title}}</view>
+
+  <!-- 有表格时显示遮罩自测开关 -->
+  <view class="mask-bar" wx:if="{{blocks[0]}}">
+    <button
+      size="mini"
+      class="mask-btn {{maskOn ? 'mask-btn-on' : ''}}"
+      bindtap="toggleMask"
+    >{{maskOn ? '关闭遮罩 · 看全表' : '遮罩自测 · 遮住答案列'}}</button>
+    <text class="mask-tip" wx:if="{{maskOn}}">点击灰色格子揭晓答案</text>
+  </view>
+
+  <block wx:for="{{blocks}}" wx:key="index" wx:for-item="b">
+    <!-- 小标题 -->
+    <view class="subhead" wx:if="{{b.t === 'h3'}}">
+      <view class="subhead-bar"></view>
+      <view>{{b.text}}</view>
+    </view>
+
+    <!-- 段落 / 列表 -->
+    <rich-text wx:if="{{b.t === 'p' || b.t === 'ul' || b.t === 'ol'}}" nodes="{{b._html}}"></rich-text>
+
+    <!-- 引用 -->
+    <view class="quote" wx:if="{{b.t === 'quote'}}">
+      <view class="quote-mark">“</view>
+      <view class="quote-text">{{b.text}}</view>
+    </view>
+
+    <!-- 跳转卡片 -->
+    <view class="nav-card" wx:if="{{b.t === 'nav'}}" data-url="{{b.tab}}" bindtap="goTab">
+      <text>{{b.text}}</text>
+    </view>
+
+    <!-- 表格 -->
+    <view class="table-wrap" wx:if="{{b.t === 'table'}}">
+      <view class="table">
+        <view class="tr tr-head">
+          <view class="th" wx:for="{{b.head}}" wx:for-item="h" wx:key="index">
+            <rich-text nodes="{{h}}"></rich-text>
+          </view>
+        </view>
+        <view class="tr" wx:for="{{b.rows}}" wx:for-item="row" wx:key="index">
+          <view
+            wx:for="{{row}}"
+            wx:for-item="cell"
+            wx:key="key"
+            class="td {{cell.masked ? 'cell-masked' : ''}}"
+            data-key="{{cell.key}}"
+            bindtap="revealCell"
+          >
+            <rich-text wx:if="{{!cell.masked}}" nodes="{{cell.html}}"></rich-text>
+            <view wx:else class="cell-hide">答案</view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 易错点清单 -->
+    <view class="mistake-list" wx:if="{{b.t === 'mistakes'}}">
+      <view class="mistake-item" wx:for="{{mistakes}}" wx:key="index" wx:for-item="m">
+        <view class="mistake-no">{{index + 1}}</view>
+        <view class="mistake-text"><rich-text nodes="{{m}}"></rich-text></view>
+      </view>
+    </view>
+
+    <!-- 错题归因四类 -->
+    <view class="type-list" wx:if="{{b.t === 'mistakeTypes'}}">
+      <view class="type-item" wx:for="{{mistakeTypes}}" wx:key="type" wx:for-item="m">
+        <view class="type-badge">{{m.type}}</view>
+        <view class="type-desc">{{m.desc}}</view>
+      </view>
+    </view>
+  </block>
+</view>

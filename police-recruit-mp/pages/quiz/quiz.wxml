@@ -1,0 +1,45 @@
+<view class="page-wrap">
+  <view class="progress-bar">
+    <text class="progress-text">精讲例题 {{doneCount}}/{{items.length}} · 答对 {{rightCount}} 题</text>
+    <button wx:if="{{allDone}}" size="mini" class="reset-btn" bindtap="reset">重做</button>
+  </view>
+
+  <view class="card q-card" wx:for="{{items}}" wx:key="id" wx:for-index="qi">
+    <view class="q-stem">
+      <text class="q-no">例 {{qi + 1}}</text>
+      <text class="q-text">{{item.stem}}</text>
+    </view>
+
+    <view class="choices">
+      <view
+        wx:for="{{item.choices}}"
+        wx:for-item="c"
+        wx:for-index="ci"
+        wx:key="index"
+        class="choice {{item.answered && ci === item.answer ? 'choice-right' : ''}} {{item.answered && ci === item.selected && ci !== item.answer ? 'choice-wrong' : ''}} {{item.answered && ci !== item.answer && ci !== item.selected ? 'choice-dim' : ''}}"
+        data-qi="{{qi}}"
+        data-ci="{{ci}}"
+        bindtap="choose"
+      >
+        <view class="choice-letter">{{letters[ci]}}</view>
+        <view class="choice-text">{{c}}</view>
+        <view wx:if="{{item.answered && ci === item.answer}}" class="choice-mark">✓</view>
+        <view wx:if="{{item.answered && ci === item.selected && ci !== item.answer}}" class="choice-mark">✗</view>
+      </view>
+    </view>
+
+    <view class="analysis" wx:if="{{item.answered}}">
+      <view class="analysis-head">
+        <text class="{{item.isRight ? 'right-text' : 'wrong-text'}}">{{item.isRight ? '回答正确' : '回答错误'}}</text>
+        <text class="answer-text">正确答案：{{item.answerLetter}}</text>
+      </view>
+      <view class="analysis-body">
+        <rich-text nodes="{{item.analysis}}"></rich-text>
+      </view>
+      <view class="trap">
+        <text class="trap-label">陷阱</text>
+        <text class="trap-text">{{item.trap}}</text>
+      </view>
+    </view>
+  </view>
+</view>

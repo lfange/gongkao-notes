@@ -1,0 +1,225 @@
+/* ===== 互动横幅 ===== */
+.inter-banner {
+  background: linear-gradient(135deg, #1a3a6b 0%, #2a5599 100%);
+  border-radius: 18rpx;
+  padding: 26rpx 28rpx;
+  margin-bottom: 28rpx;
+}
+
+.inter-title {
+  color: #fff;
+  font-size: 31rpx;
+  font-weight: 700;
+}
+
+.inter-sub {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 24rpx;
+  line-height: 1.6;
+  margin-top: 10rpx;
+}
+
+/* ===== 行内片段 ===== */
+.seg {
+  display: inline;
+  font-size: 29rpx;
+  line-height: 1.85;
+  color: #333;
+}
+
+.seg-bold {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.seg-code {
+  background: #f0f2f6;
+  color: #c0392b;
+  font-size: 26rpx;
+  border-radius: 6rpx;
+  padding: 2rpx 10rpx;
+}
+
+.seg-link {
+  color: #1a3a6b;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.seg-white {
+  color: #fff;
+}
+
+.seg-white.seg-bold {
+  color: #ffd98a;
+}
+
+.seg-white.seg-link {
+  color: #cfe0ff;
+}
+
+/* ===== 标题 ===== */
+.md-h1 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1a3a6b;
+  line-height: 1.5;
+  margin: 8rpx 0 28rpx;
+}
+
+.md-h2 {
+  display: flex;
+  align-items: flex-start;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #1a3a6b;
+  margin: 40rpx 0 18rpx;
+}
+
+.h2-bar {
+  width: 8rpx;
+  min-height: 36rpx;
+  background: #d9a62e;
+  border-radius: 4rpx;
+  margin-right: 14rpx;
+  margin-top: 6rpx;
+}
+
+.h2-text {
+  flex: 1;
+}
+
+.md-h3 {
+  font-size: 31rpx;
+  font-weight: 700;
+  color: #2b2f36;
+  margin: 30rpx 0 14rpx;
+}
+
+/* ===== 段落 / 引用 / 代码 ===== */
+.md-p {
+  margin-bottom: 16rpx;
+}
+
+.md-quote {
+  background: #fdf6e7;
+  border-left: 8rpx solid #d9a62e;
+  border-radius: 10rpx;
+  padding: 18rpx 22rpx;
+  margin: 20rpx 0;
+}
+
+.md-quote .seg {
+  color: #7a5b17;
+  font-size: 27rpx;
+}
+
+.md-code {
+  background: #2b2f36;
+  color: #e6e9ef;
+  border-radius: 12rpx;
+  padding: 22rpx 24rpx;
+  font-size: 26rpx;
+  line-height: 1.7;
+  margin: 20rpx 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.md-hr {
+  height: 1rpx;
+  background: #e3e8f0;
+  margin: 32rpx 0;
+}
+
+/* ===== 列表 ===== */
+.md-list {
+  margin-bottom: 16rpx;
+}
+
+.md-li {
+  margin-bottom: 10rpx;
+}
+
+.li-row,
+.md-sub-li {
+  display: flex;
+  align-items: flex-start;
+}
+
+.li-mark {
+  width: 40rpx;
+  flex-shrink: 0;
+  font-size: 28rpx;
+  color: #1a3a6b;
+  font-weight: 700;
+  line-height: 1.85;
+}
+
+.sub-mark {
+  width: 44rpx;
+  font-weight: 500;
+}
+
+.li-body {
+  flex: 1;
+}
+
+.md-sub-list {
+  padding-left: 40rpx;
+}
+
+/* ===== 表格 ===== */
+.md-table-wrap {
+  overflow-x: auto;
+  margin: 22rpx 0;
+  border-radius: 14rpx;
+}
+
+.md-table {
+  min-width: 100%;
+  border: 1rpx solid #e3e8f0;
+  border-radius: 14rpx;
+  overflow: hidden;
+}
+
+.md-tr {
+  display: flex;
+}
+
+.md-tr-head {
+  background: #1a3a6b;
+}
+
+.md-th {
+  flex: 1;
+  min-width: 170rpx;
+  padding: 18rpx 16rpx;
+  border-right: 1rpx solid rgba(255, 255, 255, 0.18);
+}
+
+.md-th:last-child {
+  border-right: none;
+}
+
+.md-th .seg {
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.md-td {
+  flex: 1;
+  min-width: 170rpx;
+  padding: 18rpx 16rpx;
+  border-right: 1rpx solid #e3e8f0;
+  border-top: 1rpx solid #e3e8f0;
+}
+
+.md-td:last-child {
+  border-right: none;
+}
+
+.md-td .seg {
+  font-size: 25rpx;
+  line-height: 1.7;
+}

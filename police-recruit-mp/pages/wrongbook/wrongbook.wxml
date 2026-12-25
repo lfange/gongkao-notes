@@ -1,0 +1,44 @@
+<view class="page-wrap">
+  <view class="top-bar" wx:if="{{items.length}}">
+    <text class="top-text">共 {{items.length}} 道错题</text>
+    <text class="clear-btn" bindtap="clearAll">清空</text>
+  </view>
+
+  <view class="card w-card" wx:for="{{items}}" wx:key="id">
+    <view class="w-head">
+      <text class="w-from from-{{item.from === '例题' ? 'quiz' : 'qa'}}">{{item.from}}</text>
+      <text class="w-del" data-id="{{item.id}}" bindtap="remove">删除</text>
+    </view>
+
+    <view class="w-stem">{{item.q}}</view>
+
+    <!-- 例题类错题：回显选项 -->
+    <view class="w-choices" wx:if="{{item.from === '例题'}}">
+      <view
+        class="w-choice {{cv.isAnswer ? 'w-choice-right' : ''}} {{cv.isUser && !cv.isAnswer ? 'w-choice-wrong' : ''}}"
+        wx:for="{{item.choiceViews}}"
+        wx:for-item="cv"
+        wx:key="letter"
+      >
+        <text class="w-letter">{{cv.letter}}</text>
+        <text class="w-ctext">{{cv.text}}</text>
+        <text wx:if="{{cv.isAnswer}}" class="w-tag">正确答案</text>
+        <text wx:if="{{cv.isUser && !cv.isAnswer}}" class="w-tag w-tag-wrong">你选的</text>
+      </view>
+      <view class="w-analysis"><rich-text nodes="{{item.analysis}}"></rich-text></view>
+    </view>
+
+    <!-- 自测类错题：显示答案 -->
+    <view class="w-answer" wx:else>
+      <view class="w-answer-label">参考答案</view>
+      <rich-text nodes="{{item.a}}"></rich-text>
+    </view>
+  </view>
+
+  <!-- 空态 -->
+  <view class="empty" wx:if="{{!items.length}}">
+    <view class="empty-icon">📒</view>
+    <view class="empty-text">错题本还是空的</view>
+    <view class="empty-sub">例题答错会自动收录，自测题可手动加入</view>
+  </view>
+</view>

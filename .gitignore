@@ -8,3 +8,6 @@ Desktop.ini
 # Python本地缓存
 __pycache__/
 *.pyc
+
+# 微信开发者工具本地私有配置
+police-recruit-mp/project.private.config.json

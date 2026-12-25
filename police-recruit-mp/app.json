@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/viewer/viewer",
+    "pages/detail/detail",
+    "pages/quiz/quiz",
+    "pages/practice/practice",
+    "pages/mnemonic/mnemonic",
+    "pages/wrongbook/wrongbook"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#1a3a6b",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "警械武器专题",
+    "backgroundColor": "#f4f6fa",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#1a3a6b",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "考点"
+      },
+      {
+        "pagePath": "pages/quiz/quiz",
+        "text": "例题"
+      },
+      {
+        "pagePath": "pages/practice/practice",
+        "text": "自测"
+      },
+      {
+        "pagePath": "pages/mnemonic/mnemonic",
+        "text": "速记"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

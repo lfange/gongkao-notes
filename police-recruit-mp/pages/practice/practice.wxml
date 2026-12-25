@@ -1,0 +1,22 @@
+<view class="page-wrap">
+  <view class="hint-bar">先默述答案，再点开核对 · 已展开 {{revealed}}/{{items.length}}</view>
+
+  <view class="card q-card" wx:for="{{items}}" wx:key="id" wx:for-index="i">
+    <view class="q-row" data-i="{{i}}" bindtap="toggle">
+      <view class="q-no">{{i + 1}}</view>
+      <view class="q-text">{{item.q}}</view>
+      <view class="arrow {{item.show ? 'arrow-up' : ''}}">›</view>
+    </view>
+
+    <view class="answer" wx:if="{{item.show}}">
+      <view class="answer-label">参考答案</view>
+      <view class="answer-body"><rich-text nodes="{{item.a}}"></rich-text></view>
+      <button
+        size="mini"
+        class="save-btn {{item.saved ? 'save-btn-on' : ''}}"
+        data-i="{{i}}"
+        catchtap="toggleSave"
+      >{{item.saved ? '已收录 · 点击移出' : '收入错题本'}}</button>
+    </view>
+  </view>
+</view>

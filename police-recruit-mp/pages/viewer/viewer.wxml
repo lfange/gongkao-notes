@@ -1,0 +1,76 @@
+<view class="page-wrap">
+  <!-- 警械专题：互动学习入口 -->
+  <view class="inter-banner" wx:if="{{isPoliceLaw}}" bindtap="goInteractive">
+    <view class="inter-title">⭐ 本专题支持互动学习</view>
+    <view class="inter-sub">遮罩自测表格 · 例题在线作答 · 速记口诀 · 错题自动收录，点此进入</view>
+  </view>
+
+  <block wx:for="{{blocks}}" wx:key="index" wx:for-item="b">
+    <!-- 标题 -->
+    <view class="md-h md-h1" wx:if="{{b.t === 'h1'}}">
+      <view wx:for="{{b.segs}}" wx:for-item="s" wx:key="index" wx:for-index="si" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+    </view>
+    <view class="md-h md-h2" wx:elif="{{b.t === 'h2'}}">
+      <view class="h2-bar"></view>
+      <view class="h2-text">
+        <view wx:for="{{b.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+      </view>
+    </view>
+    <view class="md-h md-h3" wx:elif="{{b.t === 'h3'}}">
+      <view wx:for="{{b.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+    </view>
+
+    <!-- 段落 -->
+    <view class="md-p" wx:elif="{{b.t === 'p'}}">
+      <view wx:for="{{b.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+    </view>
+
+    <!-- 引用 -->
+    <view class="md-quote" wx:elif="{{b.t === 'quote'}}">
+      <view wx:for="{{b.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+    </view>
+
+    <!-- 代码块 -->
+    <view class="md-code" wx:elif="{{b.t === 'code'}}">{{b.text}}</view>
+
+    <!-- 分割线 -->
+    <view class="md-hr" wx:elif="{{b.t === 'hr'}}"></view>
+
+    <!-- 列表 -->
+    <view class="md-list" wx:elif="{{b.t === 'ul' || b.t === 'ol'}}">
+      <view class="md-li" wx:for="{{b.items}}" wx:for-item="li" wx:key="index" wx:for-index="liIdx">
+        <view class="li-row">
+          <view class="li-mark">{{b.t === 'ol' ? (liIdx + 1) + '.' : '•'}}</view>
+          <view class="li-body">
+            <view wx:for="{{li.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+          </view>
+        </view>
+        <!-- 二级嵌套列表 -->
+        <view class="md-sub-list" wx:for="{{li.children}}" wx:for-item="sub" wx:key="index" wx:for-index="ci">
+          <view class="md-sub-li" wx:for="{{sub.items}}" wx:for-item="sli" wx:key="index" wx:for-index="sliIdx">
+            <view class="li-mark sub-mark">{{sub.t === 'ol' ? (sliIdx + 1) + '.' : '◦'}}</view>
+            <view class="li-body">
+              <view wx:for="{{sli.segs}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 表格 -->
+    <view class="md-table-wrap" wx:elif="{{b.t === 'table'}}">
+      <view class="md-table">
+        <view class="md-tr md-tr-head">
+          <view class="md-th" wx:for="{{b.head}}" wx:for-item="cell" wx:key="index">
+            <view wx:for="{{cell}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}} seg-white" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+          </view>
+        </view>
+        <view class="md-tr" wx:for="{{b.rows}}" wx:for-item="row" wx:key="index">
+          <view class="md-td" wx:for="{{row}}" wx:for-item="cell" wx:key="index">
+            <view wx:for="{{cell}}" wx:for-item="s" wx:key="index" class="seg seg-{{s.t}}" bindtap="onSeg" data-href="{{s.href}}">{{s.v}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </block>
+</view>
