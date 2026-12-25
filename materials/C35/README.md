@@ -1,4 +1,4 @@
-# 资料C35 · 2027母志文公安联考第一次模考
+# 资料C35 · 2027公安联考第一次模考
 
 [返回文档目录](materials/README.md)
 
@@ -572,8 +572,6 @@ D，组织专、兼职网格员协助做好矛盾纠纷排查化解工作
 
 <img src="materials/C35/images/figure-002.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C35/images/figure-003.jpeg" alt="资料配图" loading="lazy">
-
 A，A
 
 B，B
@@ -630,7 +628,7 @@ C，6 月15 日
 
 D，6 月16 日
 
-<img src="materials/C35/images/figure-004.png" alt="资料配图" loading="lazy">
+<img src="materials/C35/images/figure-003.png" alt="资料配图" loading="lazy">
 
 二、多选题
 
@@ -730,7 +728,7 @@ D，商行电脑硬盘中存储的与供货商的订货邮件、网店销售记�
 
 纷引起的故意伤害案件，根据案件办理关键时间节点（见下图）。下列关于该案办案期限的说法正确的有（）
 
-<img src="materials/C35/images/figure-005.png" alt="资料配图" loading="lazy">
+<img src="materials/C35/images/figure-004.png" alt="资料配图" loading="lazy">
 
 A，2025 年10 月15 日至2025 年10 月23 日不应计入办案期限
 

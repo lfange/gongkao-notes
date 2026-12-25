@@ -610,8 +610,6 @@ D.“跟踪回访调”形成了矛盾纠纷化解工作闭环
 
 <img src="materials/C34/images/figure-010.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-011.jpeg" alt="资料配图" loading="lazy">
-
 石南市刑事案件和电信网络诈骗案件立、破案情况图(2025年1-6月)2025年1月2025年2月2025年3月2025年4月2025年5月2025年6月2025年1月2025年2月2025年3月2025年4月2025年5月2025年6月刑事案件立案总数(件)电信网络诈骗案件立案数(件)
 
 ——刑事案件破案数(件)
@@ -646,7 +644,7 @@ A.各警务室汇总的打架斗殴警情呈平均分布状态
 
 B.各类区域打架斗殴警情呈平均分布状态
 
-<img src="materials/C34/images/figure-012.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-011.png" alt="资料配图" loading="lazy">
 
 C.南福警务室最应重点加强城中村的治理
 
@@ -1006,7 +1004,7 @@ D. 增加中午时段重点区域的巡逻警力
 
 (三)根据以下情境材料，回答79~81题。2025 年8 月底，德明县公安局落实公安部、中央政法委、教育部在全国范围开展的“护校安园”专项行动要求，实现校园安全“三个严防、三个坚决维护”的工作目标，对辖区内学校的人防、物防、技防等准备情况进行全面检查，对监控报警设备运行情况，开展模拟测试，防止出现监控死角和安全漏洞，全力护航平安开学季。
 
-<img src="materials/C34/images/figure-013.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-012.png" alt="资料配图" loading="lazy">
 
 79. ( 单选)8 月25 日，德明县公安局组织民警排查全县中小学校、幼儿园周边路段的交通安全设施，发
 
@@ -1184,7 +1182,7 @@ D.1 号厂区非法石墨加工生产造成水体严重污染
 
 (七)根据以下情境材料，回答93~96题。光明市承办全国青超足球比赛的决赛，由雄狮队主场对阵猛虎队，比赛场地在光明市人民体育场，大量球迷购买了比赛门票。光明市公安局主要负责本次比赛的安全管理工作，依法依规查处扰乱比赛秩序和违法
 
-<img src="materials/C34/images/figure-014.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-013.png" alt="资料配图" loading="lazy">
 
 犯罪行为，维护赛场及周边地区治安秩序。
 
@@ -1238,7 +1236,7 @@ D.调取赛场监控并固定证据
 
 (八)根据以下情境材料，回答97—100 题。近年来，宁州市公安局积极围绕“情指行”一体化警务运行机制开展实践探索、建设了“祥云智能警情研判系统”(见下图)。依托该系统。宁州市公安局情报指挥中心每日对全市警情进行实时监测和可视化分析研判，为提升预测预警水平提供有力支撑。
 
-<img src="materials/C34/images/figure-015.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-014.png" alt="资料配图" loading="lazy">
 
 祥云智能警情研判系统图②：矛盾纠纷类警情分布示意图图①8%拆建拆违纠纷警情态势整体概要(10.13)消费纠纷经济纠纷类别接报案( 起)环比同比劳资纠纷刑事警情
 
@@ -1300,11 +1298,11 @@ C.
 
 D.
 
+<img src="materials/C34/images/figure-015.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-016.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-017.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-018.png" alt="资料配图" loading="lazy">
 
 ### 2025 年3 月16 日多省(市、区)公务员考试《公安专业科目》试题
 
@@ -1816,7 +1814,7 @@ D. 岚山县呈高发案低破案态势，其涉经济类案件打防质效最�
 
 A.
 
-<img src="materials/C34/images/figure-019.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-018.png" alt="资料配图" loading="lazy">
 
 D.
 
@@ -1874,7 +1872,7 @@ C. ②③⑥
 
 D. ①④⑥
 
-<img src="materials/C34/images/figure-020.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-019.png" alt="资料配图" loading="lazy">
 
 44. 梦阳派出所辖区以山区自然景观旅游园区为主，园区8时开园18时闭园，内有小车停车位5000个，
 
@@ -1928,7 +1926,7 @@ C.④⑤
 
 D.②⑥
 
-<img src="materials/C34/images/figure-021.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-020.png" alt="资料配图" loading="lazy">
 
 46. 为提升地铁站的应急响应能力，民安市公安局地铁分局根据不同地铁车站的分类，制定了地铁客流分
 
@@ -1980,7 +1978,7 @@ D. ③⑤⑥
 
 案规律进行综合研判，根据四个主城区的扒窃犯罪时间和空间分布特征归纳为四种犯罪时空分布状况，并制作了示意图(见下图)。根据扒窃犯罪不同的时空分布状况，情指中心拟定的防控策略最精准的是()。
 
-<img src="materials/C34/images/figure-022.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-021.png" alt="资料配图" loading="lazy">
 
 空间时间空间分散空间聚集江东区江西区时间分散江北区江南区时间集中淮江市公安局城区扒窃犯罪时空分布情况示意图
 
@@ -2172,7 +2170,7 @@ D. ④
 
 (见下表)。以下考评内容对应考评项目正确的有()。
 
-<img src="materials/C34/images/figure-023.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-022.png" alt="资料配图" loading="lazy">
 
 A.“降警情压发案”可对应“紧急止付和预警劝阻情况”
 
@@ -2198,7 +2196,7 @@ D. 在案件高发社区开展防范入室盗窃的宣传活动
 
 “区块链技术研发”项目并已获利，老许怀疑该项目是诈骗，向领导报告后，即进入该项目的交流群中收集相关信息以研判(见下图)。对图中信息进行分析，下列选项中可直接用于追踪资金流向的有()。
 
-<img src="materials/C34/images/figure-024.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-023.png" alt="资料配图" loading="lazy">
 
 交流群内容截图
 
@@ -2222,9 +2220,9 @@ C. 分拣区域
 
 D. 存放区域
 
-<img src="materials/C34/images/figure-025.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-024.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-026.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-025.png" alt="资料配图" loading="lazy">
 
 69. (多选题)大地演艺集团向肇中市公安局提出活动申请，拟于2025年2月25 日在市展览馆举办一场
 
@@ -2328,7 +2326,7 @@ C.入户调研，与赵某天新单位领导攀谈，咨询其近期业绩情况
 
 D.交流谈心，请赵某天到办案区对其心理认知情况进行测试
 
-<img src="materials/C34/images/figure-027.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-026.png" alt="资料配图" loading="lazy">
 
 视水县袁华乡村民王某与于某是邻居，两人因门前停车位问题产生纠纷，村里组织“老娘舅”调解多次也未能让双方矛盾完全化解。2024年7 月9 日王某在自家房前安装具有360 度旋转功能的监控摄像头，若王某操控该摄像头，可以清楚的看到于某家情况。于某发现王某安装的监控摄像头后坚决反对，多次要求王某拆除，但王某均未予理睬。该监控摄像头的安装给于某本人及其家人的生活造成困扰。
 
@@ -2376,7 +2374,7 @@ D.公平合理
 
 A.海西省地质灾害年均直接经济损失最高的为东区
 
-<img src="materials/C34/images/figure-028.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-027.png" alt="资料配图" loading="lazy">
 
 B. 海西省山体滑坡灾害年均直接经济损失最低的为西区
 
@@ -2404,9 +2402,9 @@ A.对经纬西路实施交通管制，在现场来车方向组织分流
 
 B.灾害现场疑似有人员死亡，出具死亡证明并通知家属
 
-<img src="materials/C34/images/figure-029.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-028.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-030.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-029.png" alt="资料配图" loading="lazy">
 
 C.紧急疏散现场人员、车辆，在灾害现场设置警戒区域
 
@@ -2550,7 +2548,7 @@ C.诈骗
 
 D. 信用卡诈骗
 
-<img src="materials/C34/images/figure-031.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-030.png" alt="资料配图" loading="lazy">
 
 92. (多选题)李X得知陈某报案后，怕承担刑事责任，主动到彭海市公安局刑侦大队如实说明自己消费
 
@@ -2604,7 +2602,7 @@ C. 诈骗治安案件总体呈下降趋势
 
 D. 盗窃治安案件比诈骗治安案件少
 
-<img src="materials/C34/images/figure-032.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-031.png" alt="资料配图" loading="lazy">
 
 96. 在调研中，群众反映较多的问题主要集中为因矛盾纠纷引发的打架斗殴，以及车身被划、车窗玻璃被
 
@@ -2632,7 +2630,7 @@ D. 要求辖区各小区业主出资加强安防设施建设
 
 近年来，电信网络诈骗犯罪不断更新迭代，各类新手段新特点层出不穷，诈骗团伙雇佣帮信人员购买虚拟币洗钱也成为常用的手段之一。为进一步了解辖区电信网络诈骗犯罪情况，新祥市公安局情指中心对2023年电信网络诈骗案件的相关情况进行了汇总分析(见下图)，供有关部门参考。
 
-<img src="materials/C34/images/figure-033.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-032.png" alt="资料配图" loading="lazy">
 
 项目交易交易量：价格入币地址出币地址手续费交易哈希序号时间
 
@@ -2640,7 +2638,7 @@ D. 要求辖区各小区业主出资加强安防设施建设
 
 (元/个)5/6 0:23bc23****1234bw23****3321总额3.0%0x ****re235/7 9:23bo23****1234bb23****3527总额2.2%0x ****ie215/8 8:21b023****1234bi23****5220总额2.5%01**** rull5/9 9:23bc23****1234bd23****6381总额3.0%0r ****qe235/10 9:11bc23****1235bb33****3527总额2.2%01****qu215/11 0:23bc23****1236bi23****5220总额2.5%0c ****ze20图3虚拟币交易流水调证(部分截图)
 
-<img src="materials/C34/images/figure-034.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-033.png" alt="资料配图" loading="lazy">
 
 98. 为了提高反诈宣传的精准性，情指中心民警小许对案件数据分析发现，本市的电信网络诈骗案件发案
 
@@ -2678,7 +2676,7 @@ C.交易流水中的上下级银行账号
 
 D.调取银行账户的户主信息
 
-<img src="materials/C34/images/figure-035.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-034.png" alt="资料配图" loading="lazy">
 
 ### 2025年国考公安专业科目真题模考
 
@@ -3188,7 +3186,7 @@ C. ①③⑤⑥
 
 D. ②③④⑧
 
-<img src="materials/C34/images/figure-036.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-035.png" alt="资料配图" loading="lazy">
 
 42. 兴华街派出所辖区位于市中心，辖区内有很多网红打卡点且酒吧夜市多。派出所通过对今年10月份
 
@@ -3222,9 +3220,9 @@ D.5 月13 日
 
 反恐防范风险分析评估(见下图)。市公安局根据当前线索情报研判本市恐怖袭击风险分值为3分。下列选项中，关于丰华市部分单位、场所反恐防范风险等级和评价说法正确的：()
 
-<img src="materials/C34/images/figure-037.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-036.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-038.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-037.png" alt="资料配图" loading="lazy">
 
 恐怖袭击风险分值单位：分1分2分3分4分5 分81-100 分61-80 分反恐防范能力分值41-60 分21-40 分0-20 分风险评级风险评价V目标遭遇恐怖袭击的风险等级为非常低目标遭遇恐怖袭击的风险等级为比较低目标遭遇恐怖袭击的风险等级为一般Ⅱ目标遭遇恐怖袭击的风险等级为比较高I,目标遭遇恐怖袭击的风险等级为非常高反恐防范风险矩阵反恐防范能力得分情况
 
@@ -3248,9 +3246,9 @@ C. ②④⑤⑥⑦
 
 D. ①③④⑤⑦
 
-<img src="materials/C34/images/figure-039.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-038.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-040.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-039.png" alt="资料配图" loading="lazy">
 
 46. 西南某地区山轮县辖区内多路段狭窄，隐患较多，时常发生交通事故。为有针对性地开展交通事故预
 
@@ -3276,7 +3274,7 @@ C.生物专业大学生袁某(20 周岁)，生活规律，有大量上网搜索�
 
 D. 高中生赵某(16 周岁)，好奇心强，有少量上网搜索相关药品信息的记录
 
-<img src="materials/C34/images/figure-041.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-040.png" alt="资料配图" loading="lazy">
 
 48. 为进一步提升公安机关新质战斗力，盈星派出所综合指挥室通过综合运用多源信息平台，加强数据
 
@@ -3320,7 +3318,7 @@ C. 东B71059
 
 D. 东C27589
 
-<img src="materials/C34/images/figure-042.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-041.png" alt="资料配图" loading="lazy">
 
 50. 2024 年11 月，新兴市公安局经侦支队在工作中发现，张x虚构“新型桥接”网络技术项目进行非法
 
@@ -3370,7 +3368,7 @@ A. 国家政权安全
 
 B. 国土安全
 
-<img src="materials/C34/images/figure-043.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-042.png" alt="资料配图" loading="lazy">
 
 C.制度安全
 
@@ -3512,7 +3510,7 @@ D. 上级公安机关向下级公安机关下达命令后应当及时检查执�
 
 区( 占地面积约20 平方公里)开展安全防范工作。2024年3 月2 日早上8 点，小胡开车从警务室出发，计划用一天时间完成所有任务事项(见下图)。为充分考虑辖区特点与治安隐患情况，满足群众实际需求，小胡设
 
-<img src="materials/C34/images/figure-044.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-043.png" alt="资料配图" loading="lazy">
 
 计出可行的工作路线有：()利水警务室区示意图制作人：胡某制作时间：2024年3月2日安全防范工作任务清单2024.03.02序号工作地点任务事项预计花费时间①宿舍区发放反诈APP使用技巧手册，提升群众防范意识和能力
 
@@ -3536,7 +3534,7 @@ D. ②④③①
 
 ( 人)场所就业(人)场所就业( 人).就业( 人)已满12周岁，未满14周岁已满14周岁，未满15周岁已满15周岁，未满16周岁已满16周岁，未满17周岁已满17周岁，未满18周岁合计
 
-<img src="materials/C34/images/figure-045.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-044.png" alt="资料配图" loading="lazy">
 
 A. 帮助督促72 名未成年人父母依法履行监护职责
 
@@ -3574,7 +3572,7 @@ D. D
 
 王制定的预案，在全县一些路段设置临检临查卡点，由执勤民警引导过往的车辆进行检查，过滤风险隐患。
 
-<img src="materials/C34/images/figure-046.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-045.png" alt="资料配图" loading="lazy">
 
 预案中，以下不宜采取的措施有：()图例交通警察图例警车交通警察绿化带锥形桶AB)图例交通警察图例警车警车拦车路障CD
 
@@ -3646,7 +3644,7 @@ A.在小区单元楼入口处贴充电点指示牌
 
 B.开展小区内电动车违规清理专项行动
 
-<img src="materials/C34/images/figure-047.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-046.png" alt="资料配图" loading="lazy">
 
 C.向居民发放扫码充电器安全使用手册
 
@@ -3692,7 +3690,7 @@ D. 公正司法加强人权的司法保障
 
 材料：为防范个人极端案(事)件、精神障碍患者肇事肇祸、民事纠纷转化为刑事案件等导致的社会公共安全风险，东海省嘉行县公安局基于智慧警务战略，以公安机关已有的数据为基础，创新开发了“风险警情早期应对系统”(见下图)，全面整合社会数据资源，构建了不同类型的社会公共安全风险警情早期应对模型，将社会公共安全风险从事后处置向事前预防转变，有效地降低了全县社会公共安全风险案(事)件的发生。
 
-<img src="materials/C34/images/figure-048.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-047.png" alt="资料配图" loading="lazy">
 
 78. 大数据是智慧警务战略的基石。“风险警情早期应对系统”能否积极发挥应对社会公共安全风险的作
 
@@ -3868,7 +3866,7 @@ D. 北区公安分局情指中心将该风险信息上报至市突发事件信�
 
 但当晚临海市西区原计划举行万架无人机集群表演秀活动，现场已有市民、游客聚集，恐有安全风险。市公
 
-<img src="materials/C34/images/figure-049.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-048.png" alt="资料配图" loading="lazy">
 
 安局拟采取以下应急处置措施：①提升勤务等级，增加警力备勤力量；②组织警力快速前往现场，维护现场秩序；③对部分路段实施交通管制，减少现场交通拥堵；④会同相关部门在人群聚集现场采取“只进不出”措施，有序引导客流；⑤会同相关部门临时关闭现场临近地铁车站，减少客流导入；⑥提前中止无人机集群表演秀活动，并会同活动组织方和相关部门及时向社会面发布信息公告和风险预警。根据现场情况分析，上述措施中恰当的是：()
 
@@ -3928,7 +3926,7 @@ A.向阳区水利管理部门
 
 B. 向阳区市场监督部门
 
-<img src="materials/C34/images/figure-050.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-049.png" alt="资料配图" loading="lazy">
 
 C.向阳区卫生健康部门
 
@@ -4472,13 +4470,13 @@ D.
 
 A.
 
+<img src="materials/C34/images/figure-050.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-051.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-052.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-053.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-054.png" alt="资料配图" loading="lazy">
 
 B.
 
@@ -4506,7 +4504,7 @@ A.
 
 B.
 
-<img src="materials/C34/images/figure-055.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-054.png" alt="资料配图" loading="lazy">
 
 C.
 
@@ -4540,7 +4538,7 @@ D. 上传现场音视频资料
 
 省公安机关对涉虚拟币犯罪打击情况进行了调查统计(见右图)。通过立案数和破案数的逐年变化，可以推断出的是()。
 
-<img src="materials/C34/images/figure-056.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-055.png" alt="资料配图" loading="lazy">
 
 A.随着法律制度的完善和执法工作的加强，该类案件的破案率逐年上升
 
@@ -4566,11 +4564,11 @@ D.敦促相关涉案孕妇继续按期缴纳社会保险
 
 鸣的摩托车“炸街”。交警大队调取监控录像发现，该时段部分路灯已关，一名男子驾驶成色较新的某品牌浅色摩托车多次往返超速行驶，号牌部分遮挡，模糊显示“385”字样。民警小侯查询获得了同类车型车辆的登记信息(见右图)。通过该信息图，下列选项中嫌疑最大的车辆是()。
 
+<img src="materials/C34/images/figure-056.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-057.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-058.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-059.png" alt="资料配图" loading="lazy">
 
 A. 东A2DE85
 
@@ -4592,7 +4590,7 @@ C. 贾X同时和岳某、黄某商定采购价同一，，能完全体现其犯�
 
 D. 贾X在案发前存在大额债款的客观事实，，是判断其诈骗故意的主要依据
 
-<img src="materials/C34/images/figure-060.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-059.png" alt="资料配图" loading="lazy">
 
 45. 某市“西都夜总会”系一歌舞娱乐场所，位于珠峰大厦三楼，共有包厢7个，营业面积900余平方米
 
@@ -4618,9 +4616,9 @@ C. ③
 
 D. ④
 
-<img src="materials/C34/images/figure-061.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-060.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-062.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-061.png" alt="资料配图" loading="lazy">
 
 47. 2023 年9 月12 日上午8 时10 分，李家山派出所接县公安局情指中心指令，要求设卡检查涉嫌某重大
 
@@ -4652,7 +4650,7 @@ D.
 
 辆的车门。小李和小王立即上前对其盘查控制，并准备对其进行人身检查。为确保安全，下图中小李和小王选择的最恰当的检查区位是()。
 
-<img src="materials/C34/images/figure-063.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-062.png" alt="资料配图" loading="lazy">
 
 光明小区停车场示意图
 
@@ -4694,9 +4692,9 @@ D. 落实全球开放倡议
 
 52. 党的十八大以来，党在已有基础上继续前进，不断实现理论和实践上的创新突破，成功推进和拓展了
 
-<img src="materials/C34/images/figure-064.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-063.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-065.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-064.png" alt="资料配图" loading="lazy">
 
 中国式现代化。党在实践上不断丰富，推进一系列变革性实践、实现一系列突破性进展、取得一系列标志性成果。这些成就对推进和拓展中国式现代化的作用有()。
 
@@ -4868,7 +4866,7 @@ D.未通知郑某父母或其他监护人到场
 
 小区进行检查后，发现该小区存在一些设施破损、设备老旧、管理不善等问题(见下图)。针对该小区存在的问题，老王向物业公司提出了一系列针对性整改建议。下列选项中，建议合理的有()。
 
-<img src="materials/C34/images/figure-066.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-065.png" alt="资料配图" loading="lazy">
 
 A. 排查墙皮脱落风险，划定危险区并报告相关部门
 
@@ -4890,9 +4888,9 @@ C.
 
 D.
 
-<img src="materials/C34/images/figure-067.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-066.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-068.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-067.png" alt="资料配图" loading="lazy">
 
 68. 某日上午10时许，被害人马某向县公安局情指中心报警称：其被人以购买假文物的方式诈骗20万元。
 
@@ -4918,11 +4916,11 @@ A.
 
 数据，分析不同诈骗类型的危害，并根据报案数量和人均损失制作了诈骗类型危害象限图(见下图)。下图中，根据高、中、低危害程度分析原理，属于中度危害的诈骗类型有()。
 
+<img src="materials/C34/images/figure-068.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-069.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-070.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-071.png" alt="资料配图" loading="lazy">
 
 某市诈骗类型危害象限图
 
@@ -4976,7 +4974,7 @@ C.行政拘留与罚款决定均不予执行
 
 D. 行政拘留与罚款决定均应予执行
 
-<img src="materials/C34/images/figure-072.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-071.png" alt="资料配图" loading="lazy">
 
 材料(二)南方某市沙溪派出所成立于上世纪70年代，第一任所长老周为服务群众，安排民警在辖区集市口摆摊，给过往群众免费提供凉茶。40多年来，从“茶摊”到“警务夜市”再到“邻里服务中心”，变的是服务的方式和手段，不变的是为人民服务的初心和使命。近年来，该所结合辖区内流动人口多、中小学教育机构多、老旧小区多等实际情况，制定专项措施，协调警力、调配资源、统筹安排，一系列便民利民举措获得群众普遍好评，2023年获评全省模范派出所。
 
@@ -5092,7 +5090,7 @@ A.到林某的家中对其进行询问
 
 B.由一名民警和辅警询问田某
 
-<img src="materials/C34/images/figure-073.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-072.png" alt="资料配图" loading="lazy">
 
 C.询问陆某时安排一名女性工作人员在场
 
@@ -5178,9 +5176,9 @@ D.崔某与陈某的同乡关系信息
 
 89. (多选题)为充分做好处警准备，民警老李在出警途中向报警人张某了解更多警情信息。下列属于应
 
-<img src="materials/C34/images/figure-074.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-073.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-075.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-074.png" alt="资料配图" loading="lazy">
 
 该进一步了解和核实的信息有()。
 
@@ -5308,7 +5306,7 @@ D. 对进村路段实施交通管制并实行分时段放行
 
 日15 时，灾情得到有效应对，未有人员伤亡。县公安局网安部门发现有人发帖造谣：“据小道消息，此次泥石流灾害，死伤不少人，无人管理，可能会发生瘟疫。”有网民跟帖转发。网安部门协同属地派出所开
 
-<img src="materials/C34/images/figure-076.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-075.png" alt="资料配图" loading="lazy">
 
 展舆情应对，拟采取下列措施中最恰当的是()。
 
@@ -5840,7 +5838,7 @@ D.仅口头告知黄某有陈述与申辩权
 
 孙某、李某将王某推搡倒地，王某未受伤。事后，钱某担心张某伤势严重，将其送至医院后离开。案件调查过程中，李某主动供述公安机关尚未掌握的违法行为。经公安机关调查，认定赵某四人构成结伙殴打、伤害他人。根据法律的规定，结合下图，对赵某等四人的处罚认定恰当的是()。
 
-<img src="materials/C34/images/figure-077.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-076.png" alt="资料配图" loading="lazy">
 
 A. 对赵某可在E 区域或F 区域内处罚
 
@@ -5874,9 +5872,9 @@ C.走访→管理→检查→宣传→共建
 
 D.走访→宣传→共建→检查→管理
 
-<img src="materials/C34/images/figure-078.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-077.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-079.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-078.png" alt="资料配图" loading="lazy">
 
 45. 为加强普法教育，宁西县公安局计划开展法治进校园活动。为使宣传知识点更贴近学生需求，民警小
 
@@ -5902,7 +5900,7 @@ C. 丙
 
 D. 丁
 
-<img src="materials/C34/images/figure-080.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-079.png" alt="资料配图" loading="lazy">
 
 47. 米东市公安局与米东大学研究团队合作开发了警情预测系统，该预测系统把警情高发重点区域以热点
 
@@ -5962,7 +5960,7 @@ D.小区停车场和住户自装监控设备
 
 A.防范化解风险挑战、为全面建设社会主义现代化国家提供有力保障
 
-<img src="materials/C34/images/figure-081.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-080.png" alt="资料配图" loading="lazy">
 
 B. 统筹发展和安全两件大事，为推动“中国之治”奠定重要基石
 
@@ -6184,9 +6182,9 @@ D. 组织志愿者加强对楼门的邻里守望
 
 案数进行了分析，制作了“江东市刑事立案数分析图(2023.9)”(见下图)。根据图中2023 年9 月各区的立案数量，下列分析正确的有()。
 
-<img src="materials/C34/images/figure-082.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-081.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-083.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-082.png" alt="资料配图" loading="lazy">
 
 江东市刑事立案数分析图(2023.9)
 
@@ -6210,9 +6208,9 @@ C. 每日20 时至21 时，采用警用摩托车方式往返巡逻南华大道�
 
 D. 每日0 时至次日1 时，采用警车方式围绕商业街巡逻周边道路沿线
 
-<img src="materials/C34/images/figure-084.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-083.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-085.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-084.png" alt="资料配图" loading="lazy">
 
 三. 情景模拟题：根据给出的情境材料做出分析，按照提问选择正确答案。每题所设选项
 
@@ -6542,11 +6540,11 @@ C. 告知群众不随意向他人透露银行卡和短信验证码信息
 
 D. 倡导群众下载官方反诈类APP
 
+<img src="materials/C34/images/figure-085.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-086.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-087.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-088.png" alt="资料配图" loading="lazy">
 
 为最大限度防范和减少部分儿童青少年(幼儿园儿童、小学生、初中生、高中生、大学生)溺亡事件的发生，南方某省公安机关成立预防溺亡专项工作组，统筹开展全省部分儿童青少年预防溺亡工作。老李作为专项小组成员，分析了全省近六年部分儿童青少年溺亡事件情况，形成了分析报告，并绘制了“南方某省近六年部分儿童青少年溺亡情况综合分析图”(见下图)，月用精准数据引领预防溺亡工作的开展。南方某省近六年部分儿童青少年溺亡情况综合分析图
 
@@ -6598,11 +6596,11 @@ C. 每日重点加强0 时至2 时时段的预防溺亡宣传
 
 D. 全年重点加强对初中生的预防溺亡宣传
 
+<img src="materials/C34/images/figure-088.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-089.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-090.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-091.png" alt="资料配图" loading="lazy">
 
 ### 2023 年2 月26 日多省(市、区)公务员考试《公安专业科目》试题
 
@@ -7126,13 +7124,13 @@ C. C
 
 D. D
 
+<img src="materials/C34/images/figure-091.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-092.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-093.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-094.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-095.png" alt="资料配图" loading="lazy">
 
 42. 根据《刑法》规定，累犯是指因犯罪而受到一定的刑罚处罚，在刑罚执行完毕或者赦免后，于法定期
 
@@ -7202,9 +7200,9 @@ D. 指导物业加强电动自行车的停放管理并定期检查
 
 场。经勘查，发现该公司宏图楼一楼门锁被撬坏，三楼财务室被盗现金12 万元人民币。由于公司大院安装了枪式摄像头(见下图)，民警拟按照“先中心后外围”的方式采集视频资料。下列采集顺序恰当的是()。
 
-<img src="materials/C34/images/figure-096.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-095.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-097.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-096.png" alt="资料配图" loading="lazy">
 
 NW-ES图例视频监控公司大门
 
@@ -7230,9 +7228,9 @@ C.“倒爷”和“钱娘子”以相同价格从“西毒”处购入充值币
 
 D.“阿伟”以不同的价格从“倒爷”和“钱娘子”处购入充值币
 
-<img src="materials/C34/images/figure-098.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-097.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-099.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-098.png" alt="资料配图" loading="lazy">
 
 48. 普通乘客一般会选最少换乘、最短时间、最短距离的乘车路线，而扒手乘车路线明显异常。某市公安
 
@@ -7262,7 +7260,7 @@ D.2022 年10 月3 日兴嘉市佳佳宾馆的旅客住宿信息
 
 系统的警车、警务通等实时产生的信息在平台上展现，，实现了警情、警力、警车、视频的“一张图可视化”。某日，平台显示各社区的实时警情情况和警力位置(见下图)。为确保“警力跟着警情走”街面巡逻最需要增援的社区是()。
 
-<img src="materials/C34/images/figure-100.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-099.png" alt="资料配图" loading="lazy">
 
 A.文昌社区
 
@@ -7314,7 +7312,7 @@ D. 执行落实更加有力
 
 党员民警的先锋模范作用，深入开展春运“通畅安保”工作。交警小万值守主要路口确保道路通畅，情指中心民警小肖坚守岗位确保信息通畅，户籍民警小林周末不休息确保办证服务通畅。这些民警行为集中体现的人民警察核心价值观有()。
 
-<img src="materials/C34/images/figure-101.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-100.png" alt="资料配图" loading="lazy">
 
 A.忠诚
 
@@ -7486,7 +7484,7 @@ D.采取用手轻拍、触摸方法检查其衣服外层
 
 对性降低此类案件，民警对2019 年至2022 年由民事纠纷引发的刑事案件进行了调查统计(见下图)。根据图中数据，下列分析正确的有()。
 
-<img src="materials/C34/images/figure-102.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-101.png" alt="资料配图" loading="lazy">
 
 A. 从矛盾纠纷类型来看，农村地区利益格局呈多样化、复杂化
 
@@ -7514,7 +7512,7 @@ D. 杀猪盘诈骗案均经济损失超过交友婚恋诈骗一倍以上，损�
 
 应用平台”。幸福区交警大队民警小梁通过平台弹窗读取出自己责任路段的数据，绘制了“幸福区交通事故分析图(2022.7-2022.12)”(见下图)。根据图中信息, 下列分析正确的有()。
 
-<img src="materials/C34/images/figure-103.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-102.png" alt="资料配图" loading="lazy">
 
 ①商业中心路段交通事故情况事故发生主要时段(起)事故主要类型(起)造成人员伤亡(人)9:00-11:0017:00-19:0023:00-次日1:00 其他时段追尾撞人剐蹭死亡伤②有福小学门口路段交通事故情况事故发生主要时段(起)事故主要类型(起)造成人员伤亡(人)7:00-9:0015:00-17:00其他时段追尾撞人剐蹭死亡伤商业中心有福小学街边公园③街边公园路段交通事故情况事故发生主要时段(起)事故主要类型(起)造成人员伤亡(人)5:00-7:0013:00-15:0019:00-21:00其他时段追尾撞人剐蹭死亡.伤幸福区交通事故分析图(2022.7-2022.12)
 
@@ -7580,9 +7578,9 @@ C.小郑
 
 D. 小王
 
-<img src="materials/C34/images/figure-104.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-103.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-105.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-104.png" alt="资料配图" loading="lazy">
 
 材料：善泰县为建设医药产业园，征收司楠坊村15 公顷土地。按程序完成选址、环境影响评价后，建设项目获得主管部门批准。施工中，几十位村民对土地补偿不满，同时担心医药产业园排出的废水污染环境，在本村老人协会会长林x和妇女委员会主任郑x的带领下集体阻止施工，导致项目停工20 余小时。县公安局成立工作专班赶往现场，与村民面对面沟通，并加强与职能部门的衔接，借鉴“枫桥经验”化解矛盾纠纷。
 
@@ -7740,7 +7738,7 @@ D. 加强现场警戒，等待水警、消防救援等专业力量支援
 
 经查，陈某和孙某系钓鱼爱好者，因争抢垂钓位置发生口角，陈某打了孙某几拳，造成其软组织挫伤。民警进行了现场调解，制作了现场治安调解协议书(见下图)，图中双横线处表述内容不符合法律规定的是()。现场治安调解协议书
 
-<img src="materials/C34/images/figure-106.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-105.png" alt="资料配图" loading="lazy">
 
 A.当事人孙某签字情况
 
@@ -7808,7 +7806,7 @@ A.搜查须经县公安局禁毒大队大队长批准
 
 B. 搜查时侦查员表明身份可以不出示《搜查证》
 
-<img src="materials/C34/images/figure-107.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-106.png" alt="资料配图" loading="lazy">
 
 C. 姜x的妻子阻止搜查，侦查员不得强制搜查
 
@@ -7834,9 +7832,9 @@ D. 山谷村驻村警务辅助人员
 
 ()。南溪岭山谷景点示意图
 
-<img src="materials/C34/images/figure-108.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-107.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-109.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-108.png" alt="资料配图" loading="lazy">
 
 A. 疏导游客至岸边避险
 
@@ -7884,9 +7882,9 @@ C. 酒后驾驶交通事故数量在15 时至18 时最低
 
 D. 酒后驾驶交通事故数量在0 时至3 时达到峰值
 
-<img src="materials/C34/images/figure-110.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-109.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-111.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-110.png" alt="资料配图" loading="lazy">
 
 98. 为了降低潜在风险车辆肇事率，提高设点盘查工作效率，交警支队对酒后驾驶引发交通事故的肇事车
 
@@ -8422,9 +8420,9 @@ D. D
 
 员信息，遂对黄某作出当场处罚决定，并制作《当场处罚决定书》(见右图)。根据该决定书，下列选项中不符合法律规定的是()。
 
-<img src="materials/C34/images/figure-112.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-111.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-113.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-112.png" alt="资料配图" loading="lazy">
 
 A.当场对黄某罚款二百元
 
@@ -8464,9 +8462,9 @@ D. 从警务科技研发中心起飞的无人机巡逻
 
 一名男子正指着店员大声叫骂，店员向小霍反映称该男子无理取闹，请求民警将其驱离。该男子听后情绪更加激动，顺手操起店里的西瓜刀威胁店员。根据图中情形，不宜首先采取的是()。
 
-<img src="materials/C34/images/figure-114.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-113.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-115.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-114.png" alt="资料配图" loading="lazy">
 
 红阳水果店员工被持刀威胁现场示意图
 
@@ -8494,9 +8492,9 @@ D.5 个
 
 后途经乙市电影院时，听到收音机播报甲市野生动物园发生金钱豹逃出园区的信息，随即拨打110报警，称其刚刚经过甲市第一实验小学路段时看见一只疑似金钱豹的动物。乙市110接警员确认该警情属实后，下列做法不适宜的是()。
 
-<img src="materials/C34/images/figure-116.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-115.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-117.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-116.png" alt="资料配图" loading="lazy">
 
 金钱豹出逃事件示意图
 
@@ -8520,9 +8518,9 @@ C.数据中心、卫星通信站、供电机房、空调机房、职工宿舍
 
 D. 数据中心、卫星通信站、通信机房、空调机房、职工宿舍
 
-<img src="materials/C34/images/figure-118.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-117.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-119.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-118.png" alt="资料配图" loading="lazy">
 
 48. 某日，新阳公司财务人员欧某报案称：其被人以冒充领导方式诈骗10 万元，被骗资金已转入一个开
 
@@ -8554,9 +8552,9 @@ D.“吸毒人员家庭住址”=“宾馆地址及房间号”
 
 伙焦某抄起桌上的一个酒瓶威胁民警老马，老马手持警棍进行警告时，焦某突然将酒瓶砸向老马，未果后又扑向老马，老马立即使用警棍制止。下图中使用警棍应当注意避免的部位是()。图一图二图三图四图例图例图例部位部位部位
 
-<img src="materials/C34/images/figure-120.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-119.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-121.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-120.png" alt="资料配图" loading="lazy">
 
 A.图一
 
@@ -8790,7 +8788,7 @@ A.同比上涨幅度最大的是10月
 
 B.环比上涨幅度最小的是9月
 
-<img src="materials/C34/images/figure-122.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-121.png" alt="资料配图" loading="lazy">
 
 C.同比下降幅度最大的是1月
 
@@ -8818,9 +8816,9 @@ B. 在江岩区和江众区的入室盗窃案件集中点位增加巡逻警力
 
 C. 核实全市各区入室盗窃案件的具体发案时段
 
-<img src="materials/C34/images/figure-123.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-122.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-124.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-123.png" alt="资料配图" loading="lazy">
 
 D.在全市各区开展入室盗窃案件预防宣传工作
 
@@ -9006,7 +9004,7 @@ D.城郊区的入室盗窃
 
 多为群租房小区，生活其中的年轻人居多。市公安局基于此情况，结合图表中的有关信息，下列推论正确的
 
-<img src="materials/C34/images/figure-125.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-124.png" alt="资料配图" loading="lazy">
 
 是()。
 
@@ -9118,7 +9116,7 @@ D. 广场与地铁站之间可容纳人群的空间较小
 
 “叶某”的人，对方以交友为名取得自己的信任后，诱骗自己在“赢嘉网站”购买“股票”，先后被骗150 万
 
-<img src="materials/C34/images/figure-126.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-125.png" alt="资料配图" loading="lazy">
 
 元。宁城市公安局认定该案是典型的“杀猪盘”诈骗，，依法立案并组织开展侦查。经查，施某在西部某省设立“赢嘉网站”，网罗多人分成若干小组，通过网络购买包括联系方式在内的公民个人信息5 万余条，从中筛选理想诈骗目标，以交友、谈恋爱等名义，诱导被害人购买并不存在的“股票”。经过侦查，发现涉案资金均转到在东部某省办理的135 张银行卡上，上述银行卡由莫某等7 人使用。
 
@@ -9160,11 +9158,11 @@ D. 犯罪行为和犯罪结果必须均发生在我国领域之内，方可适�
 
 材料(八)当前，网络空间安全已成为我国国家安全总体发展战略的重要组成部分，值得社会各界予以关注。荣山市公安局有关部门持续关注本市各类网络空间安全相关犯罪案件，并绘制了“荣山市网络空间安全状况综合分析报告”(见图)。荣山市网络空间安全状况综合分析报告
 
+<img src="materials/C34/images/figure-126.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-127.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-128.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-129.png" alt="资料配图" loading="lazy">
 
 97. (多选题)市公安局有关部门依托警务信息平台，对2021 年度的网络安全相关犯罪案件中的网络攻
 
@@ -9744,7 +9742,7 @@ D.警车位置四
 
 警小周通过实地查看发现，辖区内某小区儿童游乐场的视频监控设置存在漏洞(见下图)。下图中需要小周提醒该小区物业改进视频监控设置的区域是()。
 
-<img src="materials/C34/images/figure-130.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-129.png" alt="资料配图" loading="lazy">
 
 小区儿童游乐场地场景图
 
@@ -9780,9 +9778,9 @@ D. ④
 
 (%)12-18岁19-30岁31-40岁41-50岁51-60岁61岁及以上
 
-<img src="materials/C34/images/figure-131.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-130.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-132.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-131.png" alt="资料配图" loading="lazy">
 
 A.41-50 岁人群比31-40岁人群感觉更安全
 
@@ -9822,9 +9820,9 @@ D. 四区
 
 犯罪嫌疑人钱X、王X、张X。李X和车牌号为海A01234的车号码为133****3323的手机之间的关系(见下图)。根据关系图，以下正确的是()。
 
-<img src="materials/C34/images/figure-133.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-132.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-134.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-133.png" alt="资料配图" loading="lazy">
 
 A. 王X 可能是海 A01234 的车主
 
@@ -9866,9 +9864,9 @@ D. 党的领导核心地位，决定了党对公安机关实施强有力的领�
 
 动员部署会并讲话，会议强调，要认真贯彻落实党中央决策部署，增强“四个意识”、坚定“四个自信”、做到“两个维护”，牢固树立以人民为中心的发展思想，扌扎实开展夏季治安打击整治“百日行动”，重拳打击突出违法犯罪，大力整治社会治安问题，攻坚化解各类安全隐患，坚决维护社会稳定，保障人民安宁，以实际行动迎接党的二十大胜利召开。以上内容体现出的公安机关新时代使命任务有()。
 
-<img src="materials/C34/images/figure-135.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-134.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-136.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-135.png" alt="资料配图" loading="lazy">
 
 A. 坚决捍卫政治安全
 
@@ -10026,7 +10024,7 @@ D. 邀请媒体宣传治安防范知识
 
 署，成功打掉一个以投资养老项目为名实施集资诈骗的犯罪集团。侦查民警绘制了“李X等人犯罪集团成员关系图”(见下图)，下列对各犯罪嫌疑人在案件中作用认定错误的有()。李X等人犯罪集团成员关系图
 
-<img src="materials/C34/images/figure-137.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-136.png" alt="资料配图" loading="lazy">
 
 A. 李X 是首要分子
 
@@ -10052,7 +10050,7 @@ D. 手表被用作赌注，予以没收
 
 意图”(见下图)，其中，拥堵延时指数数值越大，道路越拥堵，当拥堵延时指数到达预警线临界值时，疏导交通的增配警力必须已经在岗，结合下图，交警支队调派警力情况恰当的有()。
 
-<img src="materials/C34/images/figure-138.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-137.png" alt="资料配图" loading="lazy">
 
 A. 制定早高峰警力增配预案应对拥堵激增状况
 
@@ -10092,9 +10090,9 @@ D. 王某在该店储值后的详细消费记录
 
 人、注册地址、经营范围等)进行大数据分析，制作了“涉案公司注册信息词云图”(见下图)。根据该图，下列判断正确的有()。
 
-<img src="materials/C34/images/figure-139.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-138.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-140.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-139.png" alt="资料配图" loading="lazy">
 
 涉案公司注册信息词云图
 
@@ -10150,7 +10148,7 @@ D. 联系村委会工作人员前来参与调解
 
 使今后的工作更具针对性，小秦梳理了碧潭村2020 年与2021 年部分警情数据，并制作了“碧潭村部分警情统计图”(见下图)，下列分析内容恰当的有()。
 
-<img src="materials/C34/images/figure-141.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-140.png" alt="资料配图" loading="lazy">
 
 碧潭村部分警情统计图(2020-2021)
 
@@ -10208,7 +10206,7 @@ D. 物业服务企业承担共同侵权责任
 
 强弱通常分为四级(见下图)。下列选项中预警等级信号由弱到强顺序正确的是()。
 
-<img src="materials/C34/images/figure-142.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-141.png" alt="资料配图" loading="lazy">
 
 暴雨预警等级信号图
 
@@ -10276,7 +10274,7 @@ D. 赵二有继承权，赵某和李某没有继承权
 
 某受伤，民警老孙指导小王调查该案，小王说：“您检验下我的能力，有的事让我带警务辅助人员去做吧！”在同步录音录像的情况下，可以由小王带领警务辅助人员进行的是()。
 
-<img src="materials/C34/images/figure-143.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-142.png" alt="资料配图" loading="lazy">
 
 A. 询问证人
 
@@ -10452,11 +10450,11 @@ D.在网络上公开违法嫌疑人的个人信息、违法行为及处理情况
 
 “星沙市非法网络兼职情况分析报告”(见下图)。星沙市非法网络兼职情况分析报告性其它平台10%
 
+<img src="materials/C34/images/figure-143.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-144.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-145.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-146.png" alt="资料配图" loading="lazy">
 
 97. 为了制定有效的打击对策，基于图1、图2，以下推论正确的是(
 
@@ -11058,7 +11056,7 @@ C. 伤害案件
 
 D. 交通案件
 
-<img src="materials/C34/images/figure-147.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-146.png" alt="资料配图" loading="lazy">
 
 46. 某县公安局对2019年和2020年的各类警情比对分析，制作了部分警情同期比较图(如下图所示)。
 
@@ -11112,7 +11110,7 @@ D.2 号和7 号
 
 依据3 月4 日和3 月5 日的数据制作了巡逻区部分警情统计表(见下表)进行研判。其中，共接群众求助11起，纠纷23 起，治安警情37 起，刑事警情8 起，举报投诉9 起，其他3 起。根据该表，下列分析不恰当的是()。巡逻区部分警情统计表巡区巡区一巡区二巡区三时间类型3月5日3月4日3月5日3月4日3月5日3月4日群众求助纠纷治安警情刑事警情举报投诉其他合计
 
-<img src="materials/C34/images/figure-148.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-147.png" alt="资料配图" loading="lazy">
 
 A. 辖区治安警情环比上升，应提升群众安全防范意识
 
@@ -11320,7 +11318,7 @@ C.该处罚决定书中载明的申请行政复议期限正确
 
 D. 该处罚决定书中载明的提起行政诉讼期限正确
 
-<img src="materials/C34/images/figure-149.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-148.png" alt="资料配图" loading="lazy">
 
 67. 某派出所为将矛盾化解在基层，在调查小区2019、2020年民间纠纷过程中，制作了如下数据表(见
 
@@ -11352,7 +11350,7 @@ D. 提前向社会公布本地交通流量研判情况
 
 进行了统计。以下分析恰当的有()。
 
-<img src="materials/C34/images/figure-150.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-149.png" alt="资料配图" loading="lazy">
 
 甲市“两抢”案件破案统计表项目嫌疑人作案方式类别案发时间案发地点名字年龄户籍抢夺1月3日9时八达路建行门口徐某16岁南部乙市徒步抢夺抢夺8月8日20时西城工业园刘某15岁西部丙市飞车抢夺抢夺1月13日23时东华小学门口张某24岁西部丙市飞车抢夺抢夺1月16日0时万达商业街雷某20岁北部戊市拦路抢劫抢夺1月17日23时西城城中村黄某13岁中部丁市拦路抢劫抢夺1月19日19时光大居住区门口谢某15岁北部戊市徒步抢夺抢夺1月23日10时步步高产业园祝某17岁西部丙市飞车抢夺抢夺1月27日0时狮岭旧村牌坊郭某16岁中部已市拦路抢劫抢夺1月29日7时西城老车站门口周某22岁西部丙市飞车抢夺
 
@@ -11392,7 +11390,7 @@ C.除不适宜调解的外，引导当事人在登记立案前进行诉前调解
 
 D.将相关当事人、事故车辆、当事人责任等信息传递至平台
 
-<img src="materials/C34/images/figure-151.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-150.png" alt="资料配图" loading="lazy">
 
 72. 根据道路交通事故损害赔偿纠纷“网上数据一体化处理”要求，人民法院、公安机关、司法行政机关
 
@@ -11494,11 +11492,11 @@ C.历年中考期间有影响的案( 事) 件数据
 
 D.历年中考期间交通拥堵重点路段信息
 
+<img src="materials/C34/images/figure-151.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-152.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-153.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-154.png" alt="资料配图" loading="lazy">
 
 80. 甲市公安局根据综合研判，制定了一系列有效措施。下列措施不恰当的是(
 
@@ -11664,9 +11662,9 @@ D. 向检察院移送案件只移送诉讼卷不移送侦查卷
 
 材料：某市凤凰街派出所地处城市中心区，辖区面积9 平方公里，实有人口4.2 万人，属于全区政治、经济、商贸、文化的核心区域，治安状况较为复杂。为提高平安社区评价指数，提升人民群众安全感和获得感，派出所定期收集辖区警情数据，制作凤凰街派出所巡区情况分析相关图表，进行综合分析研判。
 
-<img src="materials/C34/images/figure-155.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-154.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-156.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-155.png" alt="资料配图" loading="lazy">
 
 图一巡逻路线图序号时间基本情况序号时间基本情况①10: 40入室盗窃④20: 35扒窃手机②13: 25偷盗电动车⑤21: 50酒后打架③15: 20盗窃车内财物⑥16: 30抢夺挎包表一某日巡区案发情况表
 
@@ -11716,7 +11714,7 @@ A. 上报情况，并呼叫120 到场
 
 B. 疏散群众，外围警戒
 
-<img src="materials/C34/images/figure-157.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-156.png" alt="资料配图" loading="lazy">
 
 C.抢救伤员，保护物证
 
@@ -12228,7 +12226,7 @@ D. 申请行政复议的途径和期限
 
 A.
 
-<img src="materials/C34/images/figure-158.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-157.png" alt="资料配图" loading="lazy">
 
 B.
 
@@ -12250,11 +12248,11 @@ C. ③①④②
 
 D.③①②④
 
+<img src="materials/C34/images/figure-158.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-159.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-160.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-161.png" alt="资料配图" loading="lazy">
 
 40. 某区公安分局辖区内发生一起性质恶劣的杀人案。市公安局分管刑侦副局长、刑警支队支队长，区公
 
@@ -12282,7 +12280,7 @@ D. 李某涉嫌的电信网络诈骗行为已经超过追诉期，，不予立�
 
 42. 为侦办一起刑事案件，公安机关调取了犯罪嫌疑人“小马哥”与“东方不败”在某日17：40至17：
 
-<img src="materials/C34/images/figure-162.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-161.png" alt="资料配图" loading="lazy">
 
 45 的聊天记录。根据聊天记录截图，可以获知的信息有：()
 
@@ -12300,9 +12298,9 @@ D.“小马哥”有多辆车
 
 (2016-2018年单位: 件)扰乱公共秩序类防害公共安全类侵犯人身财产妨碍社会管理类权利类2016年2017年2018年
 
-<img src="materials/C34/images/figure-163.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-162.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-164.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-163.png" alt="资料配图" loading="lazy">
 
 A.扰乱公共秩序类
 
@@ -12336,7 +12334,7 @@ C.151××××6642
 
 D.137××××6425
 
-<img src="materials/C34/images/figure-165.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-164.png" alt="资料配图" loading="lazy">
 
 46. 某县公安局指挥中心接一外省游客电话(中国移动手机号码)求助，称其独自在该县某某保护区登山
 
@@ -12360,9 +12358,9 @@ B.扶手电梯空间狭窄、安全指示标识不合理，导致踩踏事故发
 
 C.乘客出现不安全行为的主要原因是安全意识与素养不足
 
-<img src="materials/C34/images/figure-166.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-165.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-167.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-166.png" alt="资料配图" loading="lazy">
 
 D. 消除客观的不安全状态，即使发生人的不安全行为时也不会发生踩踏事故
 
@@ -12390,9 +12388,9 @@ C.
 
 D.
 
-<img src="materials/C34/images/figure-168.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-167.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C34/images/figure-169.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-168.png" alt="资料配图" loading="lazy">
 
 50. 民警甲、乙在步行街路面例行武装巡逻时，发现一女子与网上通缉人员体貌相似，遂对其盘查。以下
 
@@ -12608,7 +12606,7 @@ A.由王某与李某对高某某的住宅进行检查
 
 B.检查过程中无见证人在场，检查笔录无见证人签名
 
-<img src="materials/C34/images/figure-170.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-169.png" alt="资料配图" loading="lazy">
 
 C.依据《公安机关办理行政案件程序规定》扣押晶状物体
 
@@ -12642,7 +12640,7 @@ D. 涉案车辆可能超速行驶
 
 警枪口分别交叉警戒对方拐角，当推进距拐角1.5米处时，下列战术动作可行的有：()
 
-<img src="materials/C34/images/figure-171.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-170.png" alt="资料配图" loading="lazy">
 
 民警T 型路口推进示意图
 
@@ -12692,7 +12690,7 @@ D. 王某组织、领导黑社会性质组织犯罪，同时又有其他犯罪�
 
 定罪处罚，不再数罪并罚
 
-<img src="materials/C34/images/figure-172.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-171.png" alt="资料配图" loading="lazy">
 
 73. 据查证，甲县市场监督管理局局长陈某在履行监管职责过程中，对“黑龙帮”的强迫交易行为听之任
 
@@ -12722,6 +12720,8 @@ D. 对于需要补充侦查的，一律退回公安机关补充侦查
 
 材料：为分析入室盗窃案件的发案规律，某市公安局民警小张调取了本市第三季度入室盗窃案件数据、流入本市的盗窃前科重点人活动数据，制作了相应的数据分析图表(见下图)。
 
+<img src="materials/C34/images/figure-172.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C34/images/figure-173.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-174.png" alt="资料配图" loading="lazy">
@@ -12731,8 +12731,6 @@ D. 对于需要补充侦查的，一律退回公安机关补充侦查
 <img src="materials/C34/images/figure-176.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C34/images/figure-177.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C34/images/figure-178.png" alt="资料配图" loading="lazy">
 
 75. 根据图1、图2，可以推断出全市第三季度盗窃前科重点人活动最活跃的区域是：(
 
@@ -12930,7 +12928,7 @@ D.应加大人力和物力的投入，加紧研究运用更加科学高效的防
 
 ()丙丁图2 民警现场观察4户嫌疑人家窗户情况
 
-<img src="materials/C34/images/figure-179.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-178.png" alt="资料配图" loading="lazy">
 
 A. 甲
 
@@ -13064,4 +13062,4 @@ C.“事情怎么发展到这一步，和我说说吧！”
 
 D.“千万别激动，有什么物质要求尽管提出来，我们都能满足你。”
 
-<img src="materials/C34/images/figure-180.png" alt="资料配图" loading="lazy">
+<img src="materials/C34/images/figure-179.png" alt="资料配图" loading="lazy">

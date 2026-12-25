@@ -864,8 +864,6 @@ A. 公安工作的根本原则
 
 B. 公安工作的根本路线
 
-<img src="materials/C32/images/figure-003.jpeg" alt="资料配图" loading="lazy">
-
 C. 公安工作的基本方针
 
 D. 公安工作的基本政策
@@ -1130,7 +1128,7 @@ A.民警关某以追逃为由开警车到外地旅游
 
 B.民警王某在社区做消防宣传活动时态度不积极、服务不热情
 
-<img src="materials/C32/images/figure-004.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-003.png" alt="资料配图" loading="lazy">
 
 C.面对突发心梗而倒地的居民赵某，巡逻的民警杜某见死不救，驾警车扬长而去
 
@@ -1584,7 +1582,7 @@ C. 对警容不整的执勤民警当场纠正
 
 D. 依法作出停止执行职务的决定并直接执行
 
-<img src="materials/C32/images/figure-005.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-004.png" alt="资料配图" loading="lazy">
 
 24. (2018 年浙江省考)公安机关督察人员在现场督察中，发现正在执行交通指挥任务的民警莫某不戴警
 
@@ -1872,7 +1870,7 @@ D. 作出处罚
 
 ### 第三部分|法律基础知识及执法依据
 
-<img src="materials/C32/images/figure-006.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-005.png" alt="资料配图" loading="lazy">
 
 ### 第一节
 
@@ -3172,7 +3170,7 @@ D. 故意伤害罪
 
 警服闯入韩某家中，将屋内电脑拿走，并以韩某涉嫌组织赌博为由对其“罚款”2万元。赵某、唐某涉嫌的罪名是()。
 
-<img src="materials/C32/images/figure-007.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-006.png" alt="资料配图" loading="lazy">
 
 A. 诈骗罪
 
@@ -3318,9 +3316,9 @@ C.故意伤害罪
 
 D. 故意毁坏财物罪
 
-<img src="materials/C32/images/figure-008.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-007.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-009.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-008.png" alt="资料配图" loading="lazy">
 
 三、情境题
 
@@ -3468,7 +3466,7 @@ C. 若万某因失手而导致高空坠物，则不承担刑事责任
 
 D. 若万某因失手而导致高空坠物，则涉嫌过失致人死亡
 
-<img src="materials/C32/images/figure-010.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-009.png" alt="资料配图" loading="lazy">
 
 ### 第五节
 
@@ -3932,7 +3930,7 @@ D. 前往劳动仲裁机构申请仲裁
 
 ### 第四部分|业务能力
 
-<img src="materials/C32/images/figure-011.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-010.png" alt="资料配图" loading="lazy">
 
 ### 第一节
 
@@ -4270,7 +4268,7 @@ D. 通过打电话的形式向市民发布线索征集通告
 
 电信诈骗宣传。下面正确的做法有()。
 
-<img src="materials/C32/images/figure-012.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-011.png" alt="资料配图" loading="lazy">
 
 A.上门宣传防范电信诈骗知识，重点提醒老人防骗
 
@@ -4592,7 +4590,7 @@ D. 作为治安案件开展调查
 
 13. 近期，民警小万在“平台”上发现某小区越来越多的居民养犬，为避免居民因养犬引发纠纷，小万做
 
-<img src="materials/C32/images/figure-013.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-012.png" alt="资料配图" loading="lazy">
 
 法恰当的有()。(多选)
 
@@ -4764,9 +4762,9 @@ D.大学生比中学生更加成熟，报警警情总数低于中学生
 
 游，在网上引起广泛关注。预计国庆长假期间将有大量游客前来，为做好国庆期间兴隆村安保工作，辖区公
 
-<img src="materials/C32/images/figure-014.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-013.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-015.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-014.png" alt="资料配图" loading="lazy">
 
 安机关不必掌握的情况是()。
 
@@ -4874,9 +4872,9 @@ A. 钱某、孙某
 
 B.孙某、李某
 
-<img src="materials/C32/images/figure-016.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-015.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-017.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-016.png" alt="资料配图" loading="lazy">
 
 C. 孙某、周某
 
@@ -4978,7 +4976,7 @@ D. 钱某和李某可能不认识
 
 调整，策划串联滋事。通过情报收集，初步掌握户籍在甲区的李某住在乙区，甲区的张某、李某于某日上午接到任务分别负责印制横幅、租赁小巴车。该群体主要骨干就此事串联情况如下图，请分析该群体最可能的幕后策划者是()。
 
-<img src="materials/C32/images/figure-018.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-017.png" alt="资料配图" loading="lazy">
 
 社交群体人员联系图
 
@@ -5006,9 +5004,9 @@ D.所有用户都可能浏览到“民警小黄”的消息
 
 转账800 万元，转账后发现是有人冒用董事长进行诈骗。市公安局反诈中心立即对被骗资金流向进行分析，制作资金流向图(见下图)。以下人员涉案嫌疑最大的是()。
 
-<img src="materials/C32/images/figure-019.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-018.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-020.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-019.png" alt="资料配图" loading="lazy">
 
 佳宇公司被骗资金流向图
 
@@ -5036,7 +5034,7 @@ D.极大可能
 
 根据上表，下列判断正确的是()。项目行政复议案申请人复议审行政诉讼原告年份败诉数件总数自撤数纠错数发生数撤诉数
 
-<img src="materials/C32/images/figure-021.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-020.png" alt="资料配图" loading="lazy">
 
 A. 案件总量高位运行
 
@@ -5074,7 +5072,7 @@ D. 近期应集中警力加强街面巡逻防控力度
 
 使用新型诈骗手段的63人，下图是两类诈骗手段犯罪嫌疑人年龄结构对比图，以下分析不正确的是()。
 
-<img src="materials/C32/images/figure-022.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-021.png" alt="资料配图" loading="lazy">
 
 诈骗犯罪嫌疑人年龄结构对比图
 
@@ -5110,9 +5108,9 @@ D. 总体来说侵害人身犯罪的人数少于侵犯公共安全犯罪的人�
 
 ()。
 
-<img src="materials/C32/images/figure-023.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-022.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-024.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-023.png" alt="资料配图" loading="lazy">
 
 某县公安机关受理四类治安案件情况(2016-2018年单位：件)3655 3862殿奖舞奖刽3012 3068 3314506 456 3980;11111扰乱公共秩序类妨害公共安全类侵犯人身财产权利类妨害社会管理类2016 年2017年=2018 年
 
@@ -5140,11 +5138,11 @@ D.其他类型犯罪者流入
 
 信息，下列说法不正确的是()。
 
+<img src="materials/C32/images/figure-024.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-025.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-026.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-027.png" alt="资料配图" loading="lazy">
 
 A. 甲派出所4 月份的立案总数比乙派出所多
 
@@ -5182,9 +5180,9 @@ D. 全市应以打击其他诈骗案件为主
 
 图(如下图所示)。根据该图，以下分析结论不正确的是()。
 
-<img src="materials/C32/images/figure-028.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-027.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-029.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-028.png" alt="资料配图" loading="lazy">
 
 交通类4,159警情5,046群众2,674求助4,8392,251纠纷3,265治安2,055警情1,542刑事警情举报年度投诉部分警情同期比较图
 
@@ -5266,9 +5264,9 @@ A.案发时段烟酒店门口视频监控信息
 
 B. 案发前近几天烟酒店门口视频监控信息
 
-<img src="materials/C32/images/figure-030.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-029.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-031.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-030.png" alt="资料配图" loading="lazy">
 
 C.案发后烟酒店营业收入流水基本信息
 
@@ -5316,9 +5314,9 @@ D.该团伙可能存在分赃不均
 
 间的关系以及他们经营的公司或组织。为了更清晰地将该团伙成员及其经营的公司和组织的关系体现出来，
 
-<img src="materials/C32/images/figure-032.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-031.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-033.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-032.png" alt="资料配图" loading="lazy">
 
 情报人员绘制了用于犯罪情报分析的矩阵图。对该图中反映出来的关联关系，表述正确的是()。
 
@@ -5334,9 +5332,9 @@ D.王臣和新星有限公司一定有关系
 
 某、李某)、志庆公司(股东：张某、赵某)、海文公司(股东：王某、刘某)、华创公司(股东：韩某)。其中，海文公司是华创公司的客户：赵某和韩某接触密切。需要进一步确认的信息有：李某和刘某曾共进晚餐，刘某与赵某曾有联系。下图是侦查员依据以上线索绘制的关系图，其中方框表示公司，圆圈表示人物，实线表示已确认的信息，虚线表示未确认信息。仔细观察下图，选出说法正确的有()。
 
-<img src="materials/C32/images/figure-034.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-033.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-035.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-034.png" alt="资料配图" loading="lazy">
 
 A. 公司1 是蓝剑公司
 
@@ -5362,9 +5360,9 @@ D. 现状不明的港澳台人员占全部人员的3.66%
 
 用于分析不同类型电信网络诈骗被害人年龄分布特点，以提高防范针对性。根据下图，下列选项中表述正确的有()。部分电信网络诈骗类型被害人情况图(2021)
 
-<img src="materials/C32/images/figure-036.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-035.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-037.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-036.png" alt="资料配图" loading="lazy">
 
 A. 对20 岁以下人群应重点宣传防范刷单返利、冒充身份类诈骗知识
 
@@ -5396,7 +5394,7 @@ D. 甲市公安局应加强西城治安防控力度
 
 A.分时段上路执勤，根据时间节点配置路面警力
 
-<img src="materials/C32/images/figure-038.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-037.png" alt="资料配图" loading="lazy">
 
 B.10:00,
 
@@ -5430,9 +5428,9 @@ B. 早高峰增配警力执勤时间比晚高峰时间更长
 
 C.8 时和18 时增配警力应一样
 
-<img src="materials/C32/images/figure-039.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-038.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-040.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-039.png" alt="资料配图" loading="lazy">
 
 D.晚高峰增配警力须在16 时之前到岗到位
 
@@ -5464,11 +5462,11 @@ D.密切关注诈骗警情发案变化情况
 
 乙市被强制隔离戒毒)在甲市假日宾馆登记住宿，8月3 日，民警小李和小周前往调查。在王某住宿的宾馆前台，民警小李查阅了该宾馆的住宿登记簿(如下图所示)，从该住宿登记簿中，民警小李分析出以下信息，其中分析正确的信息有()。
 
+<img src="materials/C32/images/figure-040.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-041.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-042.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-043.png" alt="资料配图" loading="lazy">
 
 假日宾馆旅客住宿登记簿序号姓名身份证号住址房号房型入住时间张某610********某自治区*标单20170730 17:00王某440********某省乙市*标单20170801 03:00李某440********某省乙市*标单20170801 03:00赵某440********某省乙市*标双20170801 03:00钱某440********某省乙市*套房20170801 03:00
 
@@ -5524,11 +5522,11 @@ D. 扒手的乘车路线往往固定
 
 根据下图可得到的结论有()。
 
+<img src="materials/C32/images/figure-043.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-044.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-045.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-046.png" alt="资料配图" loading="lazy">
 
 A.老年人对信息诈骗手法了解较少，相对容易被骗
 
@@ -5554,9 +5552,9 @@ D.某县村(居)民委员会要定期进行摸排，排解纠纷，降低电信�
 
 (法定代表人、注册地址、经营范围等)进行大数据分析，制作了“涉案公司注册信息词云图”(见下图)。根据该图，下列判断正确的有()。涉案公司注册信息词云图
 
-<img src="materials/C32/images/figure-047.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-046.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-048.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-047.png" alt="资料配图" loading="lazy">
 
 A.涉案公司注册地址主要集中在江东市
 
@@ -5596,7 +5594,7 @@ C.18:00
 
 D.20: 00 恢复正常勤务
 
-<img src="materials/C32/images/figure-049.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-048.png" alt="资料配图" loading="lazy">
 
 三、情境题
 
@@ -5680,9 +5678,9 @@ C. 丙市
 
 D. 丁市
 
-<img src="materials/C32/images/figure-050.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-049.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-051.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-050.png" alt="资料配图" loading="lazy">
 
 7. 从图表3 数据分析，A市的兼职刷单类诈骗案件最多，市公安局反电诈中心加强了对此类案件的预警
 
@@ -5784,9 +5782,9 @@ A. 钱X 和李 X
 
 B. 孙X 和李X
 
-<img src="materials/C32/images/figure-052.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-051.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-053.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-052.png" alt="资料配图" loading="lazy">
 
 C. 李X 和马X
 
@@ -5898,7 +5896,7 @@ C.信息搜集
 
 D.警民协作
 
-<img src="materials/C32/images/figure-054.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-053.png" alt="资料配图" loading="lazy">
 
 ( 七) 根据以下情境材料，回答23—25 题。
 
@@ -5948,7 +5946,7 @@ D.加大青少年法治安全教育力度
 
 (2021 年黑龙江省考)根据党中央、国务院部署，从2021 年1 月1 日零时起，长江流域重点水域开始实行10 年禁渔。为深化推进长江禁渔专项行动，公安部成立打击长江流域非法捕捞专项整治行动工作组，对2020 年6 月以来破获的8900 余起案件进行梳理，制作了了分析报告，如下图。
 
-<img src="materials/C32/images/figure-055.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-054.png" alt="资料配图" loading="lazy">
 
 打击长江流域非法捕捞专项整治行动情况分析报告
 
@@ -6002,11 +6000,11 @@ C.核对渔民是否持有捕鱼许可证
 
 D.预防因渔民经济补偿问题引发的群体性事件
 
+<img src="materials/C32/images/figure-055.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-056.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-057.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-058.png" alt="资料配图" loading="lazy">
 
 ( 九) 根据以下情境材料，回答30—33 题。近年来，电信网络诈骗人员为规避公安机关打击，通过非法网络兼职平台将专业要求不高的任务环节分包给普通网民实施。这种非法网络兼职平台通过各种引流渠道吸收网民加入，逐步发展为专业化的网络黑灰产业，具有很大的社会危害性，星沙市公安局情指中心针对此类情况开展专题研判等工作，并制作了“星沙市非法网络兼职情况分析报告”(见下图)星沙市非法网络兼职情况分析报告性其它平台10%短视频25%图1参与非法网络兼职人员年龄分布统计图图2 吸引20-29岁人员参与非法网络兼职的引流渠道占比图
 
@@ -6040,11 +6038,11 @@ D.199****3367
 
 指中心在互联网上开设了举报入口，供了解情况的群众输入非法网络兼职活动的相关信息，并将这些信息形成的数据与电子地图相结合，生成“群众举报的非法网络兼职活动分布热力图”(见图4)，基于该图，下列做
 
+<img src="materials/C32/images/figure-058.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-059.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-060.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-061.png" alt="资料配图" loading="lazy">
 
 法不恰当的是() 。( 单选)
 
@@ -6092,7 +6090,7 @@ D. 古城区、政府机构办公地、大型商业区、文化娱乐区
 
 增多。所领导据此调整勤务部署，指令接处警民警驾车开展巡逻工作。根据辖区平面示意图(见下图)，较合适的巡逻路线是()。
 
-<img src="materials/C32/images/figure-062.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-061.png" alt="资料配图" loading="lazy">
 
 某派出所部分辖区平面示意图
 
@@ -6132,9 +6130,9 @@ D. ①②③
 
 名背包男子形迹可疑，神色慌张，走路时东张西望，一看见警察，拔腿便跑。民警追上该男子后，依法对其进行当场盘问、检查。据此，巡逻民警盘问检查的工作步骤是()。①主动出示证件并表明身份；②依法对该男子的背包进行物品安全检查；③依法对该男子进行人身安全检查；④依法、安全查验该男子身份。
 
-<img src="materials/C32/images/figure-063.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-062.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-064.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-063.png" alt="资料配图" loading="lazy">
 
 A.①④③②
 
@@ -6288,7 +6286,7 @@ C. 车辆外观特征和驶离方向
 
 D. 小区保安对事发原因的说明
 
-<img src="materials/C32/images/figure-065.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-064.png" alt="资料配图" loading="lazy">
 
 18. (2022年多省联考)某日22时许，两辆轿车在城市道路发生交通事故，交警到达现场后，根据现
 
@@ -6362,7 +6360,7 @@ A.对该男子进行约束
 
 B.将该男子带回派出所，酒醒后再做处理
 
-<img src="materials/C32/images/figure-066.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-065.png" alt="资料配图" loading="lazy">
 
 C. 对该男子进行批评教育后，让其自行回家
 
@@ -6426,7 +6424,7 @@ C.④②③①
 
 D.②①④③
 
-<img src="materials/C32/images/figure-067.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-066.png" alt="资料配图" loading="lazy">
 
 29. ( 2022 年多省联考)某日下洼乡派出所接群众报警称：邻居周某在家中大喊大叫，疑似精神病发作，
 
@@ -6620,7 +6618,7 @@ D.未对起哄人员果断使用警械驱逐
 
 势图。根据以下图表，应当适时减少警力配备的检查站是() 。( 单选)
 
-<img src="materials/C32/images/figure-068.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-067.png" alt="资料配图" loading="lazy">
 
 A.第一检查站
 
@@ -6648,7 +6646,7 @@ D.4 号位
 
 A.开展法制教育，待其情绪稳定，劝其下车
 
-<img src="materials/C32/images/figure-069.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-068.png" alt="资料配图" loading="lazy">
 
 B. 为防止其逃逸，使用锁车器锁上车轮
 
@@ -6750,7 +6748,7 @@ D. 向指挥中心报告，请求拦截
 
 (2021年多省联考)某市凤凰街派出所地处城市中心区，辖区面积9 平方公里，实有人口4.2 万人，属于全区政治、经济、商贸、文化的核心区域，治安状况较为复杂。为提高平安社区评价指数，提升人民群众安全感和获得感，派出所定期收集辖区警情数据，制作凤凰街派出所巡区情况分析相关图表，进行综合分析研判。序号时间基本情况序号时间基本情况①10: 40入室盗窃④20: 35扒窃手机②13: 25偷盗电动车⑤21: 50酒后打架③15: 20盗窃车内财物⑥16: 30抢夺挎包表一某日巡区案发情况表
 
-<img src="materials/C32/images/figure-070.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-069.png" alt="资料配图" loading="lazy">
 
 11. 结合巡逻路线图(见图一)和某日巡区案发情况表(见表一)，派出所决定调整巡防工作方案。
 
@@ -6858,7 +6856,7 @@ C. 向政府及有关部门建议，暂时调整喷泉开放时间，实现市�
 
 D. 要求城管部门规范摊位，发放摊位牌证，禁止无证摆摊
 
-<img src="materials/C32/images/figure-071.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-070.png" alt="资料配图" loading="lazy">
 
 ( 六) 根据以下情境材料，回答19-21题。
 
@@ -7214,13 +7212,13 @@ C. 向学校所在辖区派出所通报情况
 
 D. 告诫学生家长不要轻信虚假信息
 
+<img src="materials/C32/images/figure-071.png" alt="资料配图" loading="lazy">
+
 <img src="materials/C32/images/figure-072.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-073.png" alt="资料配图" loading="lazy">
 
 <img src="materials/C32/images/figure-074.png" alt="资料配图" loading="lazy">
-
-<img src="materials/C32/images/figure-075.png" alt="资料配图" loading="lazy">
 
 二、多项选择
 
@@ -7332,7 +7330,7 @@ D.指挥部设置不合理
 
 仍有车辆和人员在缓慢挪动靠近。分析此情形，执勤民警能够采取的最有效控制风险发生的方法是()。
 
-<img src="materials/C32/images/figure-076.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-075.png" alt="资料配图" loading="lazy">
 
 (单选)
 
@@ -7420,7 +7418,7 @@ C.③学校
 
 D.④海堤
 
-<img src="materials/C32/images/figure-077.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-076.png" alt="资料配图" loading="lazy">
 
 ( 三) 根据以下情境材料，回答9—12 题。
 
@@ -7574,7 +7572,7 @@ A.做好临时安置点群众的生活保障工作
 
 B.对危险区域交通进行临时管制和疏导
 
-<img src="materials/C32/images/figure-078.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-077.png" alt="资料配图" loading="lazy">
 
 C.配合卫健部门开展灾后疾病防治工作
 
@@ -7952,7 +7950,7 @@ C.损毁油气管道设施的行为；招摇撞骗的行为
 
 D.追逐、拦截他人的行为；损毁路面井盖的行为
 
-<img src="materials/C32/images/figure-079.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-078.png" alt="资料配图" loading="lazy">
 
 二、多项选择
 
@@ -8004,7 +8002,7 @@ C. 公安机关在经营时间内对其检查时，应当按照检查经营场�
 
 D. 公安机关在非经营时间内对其检查时，应当按照检查公民住所办理相关手续
 
-<img src="materials/C32/images/figure-080.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-079.png" alt="资料配图" loading="lazy">
 
 5. 甲在卖淫女乙的美容店内商量好了价格，乙便领着甲到了里间，甲将200 元人民币交给了乙，乙随手
 
@@ -8252,7 +8250,7 @@ D.崇县人民法院
 
 经口头制止无效后，民警对罗某进行约束，可以使用的装备有()。(多选)
 
-<img src="materials/C32/images/figure-081.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-080.png" alt="资料配图" loading="lazy">
 
 A.警绳
 
@@ -8574,7 +8572,7 @@ D. 黄某涉嫌绑架罪，公安机关根据检察机关的批准逮捕决定�
 
 了逮捕，并于5 月18 日10 时将黄某送至看守所羁押
 
-<img src="materials/C32/images/figure-082.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-081.png" alt="资料配图" loading="lazy">
 
 15. (2019 年公安联考)犯罪嫌疑人黄某非法占用当地草原，在草原上排放废弃物，造成草原的生态环境
 
@@ -9032,7 +9030,7 @@ C. ③
 
 D. ④
 
-<img src="materials/C32/images/figure-083.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-082.png" alt="资料配图" loading="lazy">
 
 10. 2019 年11 月3 日，李某经伤情鉴定为轻伤，于是派出所将此案立为刑事案件进行侦查，本案立为刑
 
@@ -9400,7 +9398,7 @@ D. 要求将苏某作为附带民事诉讼被告
 
 ### 警务技能
 
-<img src="materials/C32/images/figure-084.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-083.png" alt="资料配图" loading="lazy">
 
 一、单项选择
 
@@ -9544,7 +9542,7 @@ D.若民警使用武器误伤李某应当赔偿
 
 后，首先表明身份并口头警告其放下刀具，同时大喊无关群众请躲避，但嫌疑人并未停止，而是继续挥刀砍
 
-<img src="materials/C32/images/figure-085.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-084.png" alt="资料配图" loading="lazy">
 
 向群众，民警寻找机会果断开枪。下列说法正确的是()。
 
@@ -9694,9 +9692,9 @@ A.
 
 B.
 
-<img src="materials/C32/images/figure-086.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-085.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-087.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-086.png" alt="资料配图" loading="lazy">
 
 C.
 
@@ -9790,9 +9788,9 @@ C. 防止受到伤害
 
 D. 免受栽赃诬告
 
-<img src="materials/C32/images/figure-088.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-087.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-089.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-088.png" alt="资料配图" loading="lazy">
 
 8. ( 2018 年国考)为了提高人民警察自我安全保护意识，某公安机关向该局民警开展意见征集活动。下
 
@@ -9824,9 +9822,9 @@ D. ④
 
 A.两人平行站立互相立姿切角排除危险至约15 度角，同时窥视对方死角交叉进入对方警戒方向
 
-<img src="materials/C32/images/figure-090.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-089.png" alt="资料配图" loading="lazy">
 
-<img src="materials/C32/images/figure-091.png" alt="资料配图" loading="lazy">
+<img src="materials/C32/images/figure-090.png" alt="资料配图" loading="lazy">
 
 B. 两人平行一站姿一跪姿互相切角排除危险至约15 度角，同时窥视对方死角背绕进入对方警戒方向
 

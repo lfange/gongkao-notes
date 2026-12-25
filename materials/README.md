@@ -44,8 +44,8 @@
 | C32 | 习题册 | [打开资料C32](materials/C32/README.md) |
 | C33 | 习题册答案 · PDF | [打开资料C33](materials/C33/document.pdf ':ignore') |
 | C34 | 真题册 | [打开资料C34](materials/C34/README.md) |
-| C35 | 2027母志文公安联考第一次模考 | [打开资料C35](materials/C35/README.md) |
-| C36 | 27母之文模考一（纯文字版） | [打开资料C36](materials/C36/README.md) |
+| C35 | 2027公安联考第一次模考 | [打开资料C35](materials/C35/README.md) |
+| C36 | 模考一（纯文字版） | [打开资料C36](materials/C36/README.md) |
 | C37 | 第63—64节 · 刑事诉讼法（上） | [打开资料C37](materials/C37/README.md) |
 | C38 | 第65—66节 · 刑事诉讼法（下） | [打开资料C38](materials/C38/README.md) |
 | C39 | 第158—159节 · 总结课04 宪法 | [打开资料C39](materials/C39/README.md) |
@@ -55,4 +55,4 @@
 
 C02—C08、C15—C22、C37—C42 根据用户提供的 AI 总结原文整理，法律条文时效尚未逐条核验。
 
-A01、A02、B01、C09、C28、C29、C32、C34、C35、C36 由对应 document.pdf 的文字层自动转换（保留原图于 images/），题干换行、标题层级未逐条人工校对；剩余 C10—C14、C23—C27、C30、C31、C33 为扫描件，暂仍以 PDF 阅读。
+A01、A02、B01、C09、C28、C29、C32、C34、C35、C36 由对应 document.pdf 的文字层自动转换（配图见 images/），题干换行、标题层级未逐条人工校对；转换时已删除第三方机构广告页、引流二维码、带水印整页截图及署名水印。剩余 C10—C14、C23—C27、C30、C31、C33 为扫描件，暂仍以 PDF 阅读。

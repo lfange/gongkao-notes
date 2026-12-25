@@ -29,8 +29,41 @@ TITLES = {
     'C29': '公安专业知识下册',
     'C32': '习题册',
     'C34': '真题册',
-    'C35': '2027母志文公安联考第一次模考',
-    'C36': '27母之文模考一（纯文字版）',
+    'C35': '2027公安联考第一次模考',
+    'C36': '模考一（纯文字版）',
+}
+
+# 行内整串删除的引流署名/水印（直接替换为空）
+INLINE_STRIP = [
+    '微博@人须在事上磨',
+    '公考资料免费更新加微信shgk738',
+    '公考资料免费更新',
+    '免费更新加微信shgk738',
+]
+
+# 整行删除的广告/营销行（标题块或正文行匹配即丢）
+AD_LINE_RE = re.compile(
+    r'(您成警路上的坚实后盾|金盾商城|机考系统\s*[:：]|主编[⊙●o]|'
+    r'紧扣公安联考考情专业教研|课程体系完整|公安时政热点.*一网打尽|'
+    r'实战性强真题密训|因工作性质关系，对每年法律|'
+    r'^全国公安院校统一招警考试$|^公安专业科目?$|^\(?2027\s*版\)?$)'
+)
+
+# 广告区起点：正文之后的整段书籍宣传从这里截断
+TAIL_START_RE = re.compile(r'您成警路上的坚实后盾|金盾商城')
+
+# 广告图 md5 黑名单：二维码、机构封面/Logo、带水印整页截图（多文档共用同一张）
+AD_IMAGE_MD5 = {
+    'e7a9bb3d04c257e1c16ed71167704cb4',  # 二维码"扫一扫 免费学"
+    '67aea3da8282c20c4eaba5a3b9f5c241',  # 二维码"扫一扫 免费学习"
+    'c5e3310a42359be1e38c85dcb3d40fda',  # 二维码"扫一扫 免费资料"
+    'b3795cfbac1660882ea1743d726a7853',  # 带斜向水印的整页截图 ×3
+    'be6cf634c28efbb1f3a8b5c3a3af14e8',
+    '7e8fbffc6e21e6762272e65342749a50',
+    '3566aadc799f0fe5140c7815c63e85ff',  # 机构 Logo
+    '4b71c8708298debc563ec11c0f417fa4',  # 书籍封面
+    'a5c8644b6eceb176197d6861f3875099',  # 封面横幅
+    'a7d253e276b08c7251ac8403eed1e5df',  # 宣传人物照
 }
 
 WATERMARK_WORDS = [
@@ -103,6 +136,9 @@ def clean(text):
     text = text.replace('　', ' ').replace('\u2003', ' ')
     for z in ZW_CHARS:
         text = text.replace(z, '')
+    # 引流署名/水印整串删除
+    for s in INLINE_STRIP:
+        text = text.replace(s, '')
     # 句中水印：页眉文本常粘连在段末，从水印词处截断
     for w in INLINE_WM:
         idx = text.find(w)
@@ -134,6 +170,8 @@ def extract(pid):
         if not data:
             return None
         hsh = hashlib.md5(data).hexdigest()
+        if hsh in AD_IMAGE_MD5:
+            return None
         if hsh in seen_hash:
             return None
         seen_hash.add(hsh)
@@ -199,7 +237,14 @@ def render(pid, base, pages):
     flat = [it for page in pages for it in page]
     head_texts = {it[1] for it in flat if it[0] in ('h1', 'h2', 'h3')}
     items = []
+    tail_started = False
     for i, it in enumerate(flat):
+        if it[0] != 'img' and TAIL_START_RE.search(it[1] or ''):
+            tail_started = True  # 进入文末广告区，之后全部丢弃
+        if tail_started:
+            continue
+        if it[0] != 'img' and AD_LINE_RE.search(it[1] or ''):
+            continue  # 零星营销行
         if it[0] in ('h1', 'h2', 'h3'):
             if len(it[1].strip()) <= 1:
                 continue  # 封面竖排/艺术单字
