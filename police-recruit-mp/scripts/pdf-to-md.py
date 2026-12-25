@@ -36,9 +36,14 @@ TITLES = {
 # 行内整串删除的引流署名/水印（直接替换为空）
 INLINE_STRIP = [
     '微博@人须在事上磨',
-    '公考资料免费更新加微信shgk738',
     '公考资料免费更新',
     '免费更新加微信shgk738',
+]
+# 行内正则删除的引流变体（OCR/文字层可能有错字，如"免费更加微信"）
+INLINE_STRIP_RE = [
+    re.compile(r'公考资料免费更?新加?微信shgk?\s*7?38?[。\.]?'),
+    re.compile(r'免费更?新加?微信shgk?\s*7?38?[。\.]?'),
+    re.compile(r'加?微信\s*shgk\s*738[。\.]?'),
 ]
 
 # 整行删除的广告/营销行（标题块或正文行匹配即丢）
@@ -139,6 +144,8 @@ def clean(text):
     # 引流署名/水印整串删除
     for s in INLINE_STRIP:
         text = text.replace(s, '')
+    for rx in INLINE_STRIP_RE:
+        text = rx.sub('', text)
     # 句中水印：页眉文本常粘连在段末，从水印词处截断
     for w in INLINE_WM:
         idx = text.find(w)
